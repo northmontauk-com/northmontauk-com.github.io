@@ -91,7 +91,7 @@
         <form class="form" id="contactForm" action="https://cgnew.wpengine.com/apis/north/form/create/" method="POST">
             <input type="text" name="name" id="name" placeholder="Your Name" required>
             <input type="email" name="email" id="email" placeholder="Your Email" required>
-            <input type="text" name="address" class="hidden" tabindex="-1" autocomplete="off">
+            <input type="text" name="subject" class="hidden" tabindex="-1" autocomplete="off">
             <button type="submit" class="button">Submit</button>
         </form>
         <div class="thank-you" id="thankYouMessage" style="display: none;">
@@ -111,13 +111,11 @@
 
         const form = e.target;
         const formData = new FormData(form);
-        const honeypot = formData.get('address');
 
-        // Honeypot check
-        if (honeypot) {
-            console.log('Bot detected');
-            return;
-        }
+        // Honeypot: field is named "subject" in the HTML so browsers won't
+        // autofill it, but the endpoint expects it as "address"
+        formData.append('address', formData.get('subject') || '');
+        formData.delete('subject');
 
         try {
             const response = await fetch(form.action, {
@@ -133,17 +131,14 @@
                     form.style.display = 'none';
                 } else {
                     document.getElementById('Error').style.display = 'block';
-                    form.style.display = 'none';
                 }
             } else {
                 console.error('HTTP error:', response.status);
                 document.getElementById('Error').style.display = 'block';
-                form.style.display = 'none';
             }
         } catch (error) {
             console.error('Error:', error);
             document.getElementById('Error').style.display = 'block';
-            form.style.display = 'none';
         }
     });
 </script>
