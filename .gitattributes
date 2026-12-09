@@ -1,0 +1,6 @@
+# Keep LF line endings so intro.js matches the integrity hash in index.html.
+* text=auto eol=lf
+*.avif binary
+*.webp binary
+*.png binary
+*.woff2 binary
