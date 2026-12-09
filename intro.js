@@ -107,7 +107,6 @@ opener.hidden = false;
   const pref = matchMedia('(prefers-reduced-motion: reduce)');
   const switches = [...document.querySelectorAll('.tide-switch')];
   const scenes = [...document.querySelectorAll('.hero,.tide-frame,.night-water')];
-  const ripple = document.querySelector('.ripple-key');
   let paused = false;
   const replay = document.querySelector('.observe');
   const night = document.querySelector('.night-water');
@@ -118,7 +117,8 @@ opener.hidden = false;
       b.hidden = pref.matches;
       b.querySelector('span').textContent = paused ? 'Resume motion' : 'Pause motion';
     }
-    ripple.hidden = pref.matches; replay.hidden = pref.matches; replay.disabled = paused;
+    replay.hidden = pref.matches; replay.disabled = paused;
+    document.dispatchEvent(new Event('tides:change'));
   }
   for (const b of switches) b.addEventListener('click', () => { paused = !paused; updateControls(); });
   pref.addEventListener('change', updateControls); updateControls();
@@ -132,9 +132,32 @@ opener.hidden = false;
     scenes.forEach(s => io.observe(s));
   } else { scenes.forEach(s=>visible.add(s));runVisible(); }
   document.addEventListener('visibilitychange', runVisible);
-  ripple.addEventListener('click', () => {
-    if (paused || pref.matches) return;
-    const frame = ripple.closest('.tide-frame'); frame.classList.remove('splash-now');
-    void frame.offsetWidth; frame.classList.add('splash-now');
-  });
+})();
+
+// The photograph remains the accessible, responsive source. This silent overlay is decorative.
+(() => {
+  const v = document.querySelector('.current-film');
+  if (!v || !('IntersectionObserver' in window) || !v.canPlayType('video/webm; codecs="vp8"')) return;
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const contrast = matchMedia('(forced-colors: active)');
+  const connection = navigator.connection;
+  const frame = v.closest('.tide-frame');
+  let visible = false, failed = false, revision = 0;
+  function sync() {
+    const id = ++revision;
+    if (reduced.matches || contrast.matches || connection?.saveData || failed) {
+      v.pause(); v.classList.remove('lit'); return;
+    }
+    if (!visible || document.hidden || root.classList.contains('tides-paused')) { v.pause(); return; }
+    if (!v.getAttribute('src')) { v.muted = true; v.src = v.dataset.film; }
+    v.play().then(() => { if (id === revision) v.classList.add('lit'); }).catch(e => {
+      if (id === revision && e.name !== 'AbortError') { failed = true; v.classList.remove('lit'); }
+    });
+  }
+  const io = new IntersectionObserver(es => {const e = es[es.length-1];visible = e.isIntersecting && e.intersectionRatio >= .15; sync();}, {threshold:[0,.15]});
+  io.observe(frame);
+  document.addEventListener('tides:change',sync); document.addEventListener('visibilitychange',sync);
+  reduced.addEventListener('change',sync); contrast.addEventListener('change',sync);
+  v.addEventListener('error',()=>{ failed=true; v.classList.remove('lit'); });
 })();
