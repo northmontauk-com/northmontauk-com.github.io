@@ -1,121 +1,373 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="canonical" href="https://northmontauk.com/"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0a2330"><title>North Montauk — By invitation</title><meta name="description" content="A private lighthouse island, reached by water. North Montauk, by invitation."><link rel="icon" href="favicon.png" type="image/png"><link rel="preload" media="(min-width:621px)" href="assets/display.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:House;src:url('assets/display.woff2') format('woff2');font-weight:500;font-display:swap}@font-face{font-family:House;src:url('assets/display-italic.woff2') format('woff2');font-weight:500;font-style:italic;font-display:swap}@font-face{font-family:Letter;src:url('assets/sans.woff2') format('woff2');font-weight:500;font-display:swap}
-:root{--cream:#f4f1e9;--navy:#102a30;--gold:#c9b484;--muted:#53635d;--edge:clamp(24px,5.8vw,100px);--serif:House,Georgia,serif;--sans:Letter,Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--navy);font:500 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}button,input{font:inherit;color:inherit}button,a{touch-action:manipulation}button{cursor:pointer}a{color:inherit;text-decoration:none}em{font-weight:500}p,h1,h2,figure{margin:0}::selection{background:#d7cfae;color:#152b2d}:focus-visible{outline:2px solid #a28040;outline-offset:5px}.skip{position:absolute;z-index:5;left:15px;top:10px;transform:translateY(-150%);background:white;color:black;padding:10px}.skip:focus{transform:none}.bar{position:absolute;z-index:2;top:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:22px var(--edge);color:#fffcf4}.bar:after{content:'';position:absolute;bottom:0;left:var(--edge);right:var(--edge);height:1px;background:#f2e6ce4f}.wordmark,.foot-brand{font:500 clamp(23px,2.2vw,37px)/1 var(--serif);letter-spacing:-.035em}.wordmark{display:flex;align-items:center;gap:12px}.star{width:34px;height:36px;fill:none;stroke:var(--gold);stroke-width:1.2}.solid{fill:var(--gold);stroke:none}nav{display:flex;gap:clamp(18px,3.3vw,58px);align-items:center}nav a,.down,.foot-up{font:500 10px/1.4 var(--sans);letter-spacing:.15em;text-transform:uppercase}nav a{padding:9px 0}nav a:hover,.foot-up:hover{text-decoration:underline;text-underline-offset:6px}nav a span{font:15px Arial;margin-left:6px;color:var(--gold)}.hero{position:relative;min-height:660px;height:91svh;max-height:1040px;background:#09263c;color:#fffaf0;isolation:isolate}.hero picture,.hero-photo,.hero-shade{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.hero-photo{object-fit:cover;object-position:61% 49%}.hero-shade{background:linear-gradient(90deg,rgba(3,15,24,.57),rgba(3,15,24,.21) 52%,transparent 77%),linear-gradient(0deg,rgba(4,14,20,.67),transparent 36%,transparent 72%,rgba(4,15,24,.4))}.hero-copy{position:absolute;left:var(--edge);bottom:clamp(132px,19%,220px);right:25px}.eyeline,.figure-note,.plate figcaption span{font:500 10px/1.5 var(--sans);letter-spacing:.19em;text-transform:uppercase}.eyeline{display:flex;align-items:center;gap:12px;color:#f8e8c3}.eyeline i{width:32px;height:1px;background:currentColor}.eyeline span{opacity:.65}.ink{color:#6a654e}.hero h1{font:500 clamp(72px,8.65vw,160px)/.86 var(--serif);letter-spacing:-.052em;margin:28px 0 22px}.hero-detail{font:500 clamp(18px,1.5vw,25px)/1.3 var(--serif);color:#fff5e6}.hero-foot{position:absolute;bottom:30px;left:var(--edge);right:var(--edge);display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #ece8d44d;padding-top:18px}.down{display:inline-flex;align-items:center;gap:14px;min-height:36px}.down span{display:grid;place-items:center;width:32px;height:32px;border:1px solid #cbbda37d;border-radius:50%;font:16px Arial}.down:hover span{background:#ffffff1f}.figure-note{color:#f3ead5;letter-spacing:.13em;font-size:9px}.figure-note b{font:italic 17px var(--serif);color:#e4c68e}.journal{max-width:1620px;margin:auto;padding:clamp(75px,9vw,155px) var(--edge) clamp(74px,8vw,140px)}.journal-head{margin-left:8%;max-width:880px}.journal h2,.invite h2,dialog h2{font:500 clamp(53px,6.3vw,107px)/.98 var(--serif);letter-spacing:-.045em;margin:18px 0}.journal .dek,.plate>p,.invite p:not(.eyeline),dialog p:not(.eyeline){color:var(--muted);font-size:clamp(13px,1.05vw,17px);line-height:1.75}.plates{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,8vw,145px);margin-top:clamp(42px,5vw,82px);align-items:start}.plate img{display:block;width:100%;height:100%;object-fit:cover}.plate picture{display:block;overflow:hidden}.study{width:min(100%,445px);justify-self:center}.study picture{aspect-ratio:501/639}.study img{object-position:center}.seals{margin-top:clamp(75px,8vw,145px)}.seals picture{aspect-ratio:1.72}.plate figcaption{display:flex;align-items:baseline;gap:17px;padding:12px 0;border-bottom:1px solid #c7c6b9}.plate figcaption span{color:#665d46;font-size:9px}.plate figcaption b{font:500 clamp(25px,2.7vw,42px)/1.15 var(--serif);letter-spacing:-.035em}.plate>p{margin-top:13px;max-width:430px}.invite{border-top:1px solid #cecebf;background:#e9e9dd;padding:clamp(64px,7vw,120px) var(--edge)}.invite-inner{max-width:1060px;margin:auto;display:grid;grid-template-columns:1fr 1.93fr;gap:10%;align-items:center}.sealmark{justify-self:center;width:min(140px,100%);color:#8b825f;text-align:center}.sealmark svg{width:100%;display:block;fill:none;stroke:currentColor;stroke-width:.7}.sealmark span{font:500 12px var(--serif);display:block;margin-bottom:4px}.introduce{display:inline-flex;align-items:center;justify-content:space-between;gap:26px;border:0;border-bottom:1px solid #8b856c;background:none;padding:11px 0;color:var(--navy);font:500 15px/1.35 var(--sans);margin-top:20px}.introduce span{font:20px Arial;color:#6f715b;transition:transform .2s}.introduce:hover span{transform:translate(2px,-2px)}footer{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#102a30;color:#f2ede0;padding:28px var(--edge)}.foot-brand{font-size:26px}.foot-up{font-size:9px}.foot-up span{margin-left:10px;color:var(--gold)}dialog{border:1px solid #ccc8b8;background:var(--cream);color:var(--navy);padding:0;text-align:left;width:min(490px,calc(100% - 28px));max-height:90svh;overflow:auto}dialog::backdrop{background:rgba(8,25,31,.77)}.dialog-inner{padding:clamp(26px,4vw,45px);position:relative}.close{position:absolute;right:12px;top:9px;border:0;background:transparent;font:30px/1 Georgia;width:35px;height:35px}.dialog-inner h2{font-size:48px;margin:18px 0 8px}.dialog-inner form{margin-top:24px}.dialog-inner label{display:block;margin:13px 0 0;font-size:12px}.dialog-inner input{display:block;width:100%;min-height:40px;padding:7px 2px;background:transparent;border:0;border-bottom:1px solid #8e9789;border-radius:0;font-size:16px}.dialog-inner input:focus{outline:0;border-color:var(--navy);box-shadow:0 1px var(--navy)}body.dialog-open{overflow:hidden}[hidden]{display:none!important}
-@media(max-width:800px){.hero{min-height:600px;height:85svh}.hero h1{font-size:clamp(65px,9.3vw,90px)}.journal-head{margin-left:0}.plates{gap:30px}.bar{padding-block:18px}}
-@media(max-width:620px){:root{--edge:22px}.bar{padding-block:16px}.star{width:26px;height:30px}.wordmark{gap:8px;font-size:25px}nav{gap:12px}nav a{font-size:8px;letter-spacing:.09em}nav a:first-child{display:none}nav a span{margin-left:2px}.hero{height:88svh;min-height:585px;max-height:900px}.hero-photo{object-position:68% 37%}.hero-shade{background:linear-gradient(0deg,#04151fe8 0%,#04151fa8 20%,#03131c30 48%,transparent 67%,#06151f77 100%)}.hero-copy{bottom:109px;right:var(--edge)}.hero h1{font-size:clamp(54px,11.8vw,75px);line-height:.92;margin:20px 0 14px}.hero-detail{font-size:19px}.eyeline{font-size:8px;gap:8px}.eyeline i{width:24px}.hero-foot{bottom:20px;padding-top:12px}.down{font-size:8px;gap:7px;letter-spacing:.1em}.down span{width:26px;height:26px}.figure-note{font-size:7px;letter-spacing:.08em}.figure-note b{font-size:14px}.journal{padding-top:62px;padding-bottom:60px}.journal h2{font-size:clamp(45px,11vw,63px);margin:16px 0 12px}.journal .dek{max-width:30em}.plates{grid-template-columns:1fr;gap:38px;margin-top:35px}.study{width:86%;justify-self:start}.seals{margin:0 0 0 11%}.study picture{aspect-ratio:496/590}.seals picture{aspect-ratio:1.24}.plate figcaption{padding:10px 0}.plate>p{font-size:12px}.invite-inner{grid-template-columns:1fr;gap:22px}.sealmark{justify-self:start;width:47px}.sealmark span{display:none}.invite h2{font-size:59px}.wide-only{display:none}footer{padding-block:22px}.foot-brand{font-size:22px}.foot-up{font-size:8px}.dialog-inner h2{font-size:45px}}
-@media(max-height:560px) and (min-width:621px){.hero{min-height:480px}.hero-copy{bottom:96px}.hero h1{font-size:66px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>North Montauk — A private island by invitation</title>
+  <meta name="description" content="Discover North Montauk, a private lighthouse island in New York. Explore plans for summer concerts, weddings and private gatherings by invitation.">
+  <meta name="theme-color" content="#0a202e">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://northmontauk.com/">
+  <meta property="og:title" content="North Montauk — Meet me on the island.">
+  <meta property="og:description" content="A private island in New York. Arrive by water. By invitation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://northmontauk.com/">
+  <meta property="og:image" content="https://northmontauk.com/images/north-montauk.jpg">
+  <meta property="og:image:alt" content="A rendering of the island, its granite lighthouse and a yacht at the landing.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/lighthouse-mark.png" type="image/png">
+  <link rel="preload" href="images/island.jpg" as="image" fetchpriority="high">
+  <link rel="preload" as="font" href="fonts/cormorant-normal-500.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="fonts/cormorant-italic-500.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css" integrity="sha384-elv3nawQhHjbtBEW6jwncA7213xwcIF4q0k9iheBzLl02H/ECO6spb6SgRAjQOsz">
+  <script src="island.js" integrity="sha384-BGBDBhdRZsghPtC8NPf2XrdOI6PTJMJ8C3Oae3YaYAa2dhvrNETyZdno10L/dZbL" defer></script>
+  <script src="ambience.js" integrity="sha384-WNOmoxZvy01ejAPjv+yPQ0odXOoxA8pWQI8hh1o6GK4H+Or0FTBMEO9EPUsq9g4w" defer></script>
+  <script src="passage.js" integrity="sha384-HrOSy4jp9U08N4Y0LXZmA6JbI+PW+QNevtLShPAwuEBTpHwaE0iJV/RlpvSBDpDL" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar frame">
+      <a class="brand" href="#top" aria-label="North Montauk home">
+        <span class="seal"><img data-backup="backup/signature.png" src="images/signature.png" alt="" width="600" height="450"></span>
+        <span class="wordmark"><img data-backup="backup/signature.png" src="images/signature.png" alt="North Montauk" width="600" height="450"></span>
+      </a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#island">The island</a>
+        <a href="#crossing">The crossing</a>
+        <a href="#gatherings">Gatherings</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <a class="invite" href="#invitation"><svg aria-hidden="true" width="19" height="15" viewBox="0 0 22 17" fill="none" stroke="currentColor" stroke-width="1.25"><rect x="1" y="1" width="20" height="15" rx="1"/><path d="m1.5 2 9.5 7.4L20.5 2"/></svg>By invitation</a>
+      <button type="button" hidden class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="title">
+      <picture id="scene">
+        <img id="panorama" data-portrait="backup/island-portrait.jpg" data-backup="backup/island.jpg" src="images/island.jpg" width="1536" height="1024" alt="Artist’s rendering. Aerial view of the lighthouse, a yacht at the pier and a sailcloth tent on the island lawn." fetchpriority="high">
+      </picture>
+      <canvas id="sea-light" hidden aria-hidden="true"></canvas>
+      <div class="hero-content frame">
+        <div class="headline">
+          <p class="label">A private island <span class="diamond" aria-hidden="true"></span> New York</p>
+          <h1 id="title"><span>Meet me</span><br><em>on the island.</em></h1>
+          <p class="tagline">Arrive by water. By invitation.</p>
+        </div>
+        <div class="base">
+          <a class="discover" href="#island" aria-label="Explore the island">
+            <svg aria-hidden="true" width="20" height="30" viewBox="0 0 20 30" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.5" y="1.5" width="17" height="27" rx="8.5"/><path d="M10 8v5" stroke-linecap="round"/></svg>Explore the island
+          </a>
+          <div class="picker" hidden>
+            <button id="sea-motion" type="button" hidden aria-label="Pause scene animation">
+              <svg width="18" height="18" aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path class="hold" d="M5 3H8V17H5ZM12 3H15V17H12Z"/><path class="play" d="M5 3L17 10L5 17Z"/></svg>
+            </button>
+            <p class="view-caption" aria-live="polite" aria-atomic="true"><span id="view-title">Golden hour</span><span class="sr">, artist’s rendering</span></p>
+            <div class="choices" role="group" aria-label="Choose an island view">
+                <button type="button" data-view="island" data-alt="Aerial view of the lighthouse, a yacht at the pier and a sailcloth tent on the island lawn." aria-label="Golden hour" aria-pressed="true" title="Golden hour"><img width="88" height="56" data-backup="backup/island.jpg" src="images/island.jpg" fetchpriority="low" alt=""></button>
+                <button type="button" data-view="yacht" data-alt="A white yacht beside the teak pier, with the garden pavilion beyond." aria-label="The landing" aria-pressed="false" title="The landing"><img width="88" height="56" data-backup="backup/yacht.jpg" src="images/yacht.jpg" fetchpriority="low" alt=""></button>
+                <button type="button" data-view="beacon" data-alt="A path through hydrangeas leads to the lighthouse at sunset." aria-label="In the gardens" aria-pressed="false" title="In the gardens"><img width="88" height="56" data-backup="backup/beacon.jpg" src="images/beacon.jpg" fetchpriority="low" alt=""></button>
+                <button type="button" data-view="dusk" data-alt="A DJ plays from the lighthouse terrace above candlelit tables." aria-label="After dark" aria-pressed="false" title="After dark"><img width="88" height="56" data-backup="backup/dusk.jpg" src="images/dusk.jpg" fetchpriority="low" alt=""></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <section id="island" tabindex="-1" class="arrival paper" aria-labelledby="arrival-title">
+      <div class="frame copy-pair">
+        <div>
+          <p class="label">The island</p>
+          <h2 id="arrival-title">The evening begins<br><em>on the water.</em></h2>
+        </div>
+        <div class="prose">
+          <p>From the deck, look for the lantern. The granite lighthouse has stood here since 1869. Just off the rocks, seals swim in the shallows.</p>
+          <p>For summer 2027, we’re planning a handful of evenings on the island. Boats would bring guests to the pier before sunset and take them home after the last set.</p>
+        </div>
+      </div>
+      <figure class="landing frame">
+        <img data-backup="backup/yacht.jpg" src="images/yacht.jpg" width="1874" height="839" alt="A yacht at the proposed landing, with the garden pavilion and lighthouse behind it." loading="lazy" decoding="async">
+        <figcaption><span>The landing</span><span>Artist’s rendering</span></figcaption>
+      </figure>
+      <div class="voyage frame" id="crossing" tabindex="-1" role="group" aria-labelledby="crossing-title">
+        <div class="voyage-title">
+          <h3 id="crossing-title">The lighthouse <em>run.</em></h3>
+          <button hidden id="sail" type="button" aria-controls="film">
+            <svg width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"><path class="sloop" d="M11 2 3 15h8zM14 5v10h7ZM2 18h20l-4 4H6Z"/><path class="hold" d="M8 4V20M16 4V20" stroke-width="3"/></svg>
+            <span>Set sail</span>
+          </button>
+        </div>
+        <div class="seascape">
+<svg id="passage" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 408" width="1200" height="408" role="img" aria-labelledby="passage-name" aria-describedby="passage-description">
+ <title id="passage-name">A sail to North Montauk</title>
+ <desc id="passage-description">A cream-sailed boat leaves the pier at sunset. Harbor seals surface as the boat passes a buoy. The sun sets and the lighthouse beam sweeps over the sea as the boat arrives.</desc>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#245975"/><stop offset=".53" stop-color="#80b1be"/><stop offset=".81" stop-color="#f7ca9e"/><stop offset="1" stop-color="#ffc289"/></linearGradient>
+  <linearGradient id="blue-hour" x2="0" y2="1"><stop stop-color="#07162f"/><stop offset=".54" stop-color="#19365a"/><stop offset=".84" stop-color="#745979"/><stop offset="1" stop-color="#ed9272"/></linearGradient>
+  <linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#6599a3"/><stop offset=".31" stop-color="#286176"/><stop offset=".72" stop-color="#103948"/><stop offset="1" stop-color="#092438"/></linearGradient>
+  <linearGradient id="canvas-light" x2="1" y2=".1"><stop stop-color="#f1c688"/><stop offset=".22" stop-color="#fff1d5"/><stop offset=".95" stop-color="#fffbe9"/><stop offset="1" stop-color="#ddb684"/></linearGradient>
+  <linearGradient id="tower" x1="0" y1="0" x2="1" y2=".03"><stop stop-color="#c88c56"/><stop offset=".2" stop-color="#f8d7a5"/><stop offset=".5" stop-color="#d9af83"/><stop offset=".64" stop-color="#af8769"/><stop offset="1" stop-color="#6a5f5b"/></linearGradient>
+  <linearGradient id="luminous" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffdd94" stop-opacity="0"/><stop offset=".72" stop-color="#ffdb93" stop-opacity=".36"/><stop offset="1" stop-color="#ffe8a3" stop-opacity=".82"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#fffbd2"/><stop offset=".26" stop-color="#ffe990" stop-opacity=".6"/><stop offset="1" stop-color="#ffd16d" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gleam"><stop stop-color="#fff2bc" stop-opacity=".86"/><stop offset="1" stop-color="#ffdd83" stop-opacity="0"/></radialGradient>
+  <g id="flight" fill="none" stroke="#1b3949" stroke-width="2.5" stroke-linecap="round"><path d="M-17 -6Q-6 -9 0 0Q4 -9 15 -11"/></g>
+  <g id="grass" fill="#254748"><path d="M-17 0Q-15 -17 -6 -14Q-3 -24 1 -22Q9 -21 8 -15Q16 -16 18 -3Z"/><path d="M-17 -1Q-12 -22 -5 -13Q-4 -22 4 -20Q1 -18 -3 -10L-8 -11Z" fill="#8b956a"/></g>
+  <g id="fountain"><path d="M-55 0Q-42 -5 -30 0M-9 3Q4 0 23 3M31 -2Q45 -5 54 -3" fill="none" stroke="#adced0" stroke-width="1.7" stroke-linecap="round"/></g>
+  <g id="pine"><path d="M-1 1V-50" stroke="#543d32" stroke-width="4"/><path d="M-22 -11L-13 -22L-18 -21L-9 -35L-13 -33L0 -60L12 -34L8 -35L16 -21L12 -21L21 -10L9 -13L1 -10L-8 -14Z" fill="#173d41"/></g>
+  <g id="post"><path d="M-4 0V-39Q0 -42 4 -39V1" fill="#4b423b"/><path d="M-4 0V-39L-1 -40V0" fill="#bc895b"/><path d="M-5 -32H5M-5 -29H5" stroke="#e9c38d" stroke-width="2"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M0 -160H1200V245H0Z"/>
+ <g class="twilight" opacity="0">
+  <path fill="url(#blue-hour)" d="M0 -160H1200V245H0Z"/>
+  <g fill="ivory" opacity=".83"><circle cx="87" cy="22" r="1.6"/><circle cx="39" cy="-15" r="1.6"/><circle cx="657" cy="50" r="1"/><circle cx="895" cy="90" r="1"/><circle cx="40" cy="116" r="0.75"/><circle cx="1058" cy="82" r="1"/><circle cx="774" cy="29" r="0.75"/><circle cx="1198" cy="102" r="1"/><circle cx="1118" cy="-7" r="1.6"/><circle cx="285" cy="72" r="0.75"/><circle cx="285" cy="25" r="1.6"/><circle cx="316" cy="78" r="1"/><circle cx="1046" cy="-27" r="1.6"/><circle cx="881" cy="21" r="1.6"/><circle cx="1061" cy="59" r="0.75"/><circle cx="486" cy="-1" r="1"/><circle cx="445" cy="34" r="1"/><circle cx="26" cy="91" r="1"/><circle cx="912" cy="-67" r="1"/><circle cx="103" cy="86" r="1"/><circle cx="898" cy="60" r="0.75"/><circle cx="954" cy="68" r="1.6"/><circle cx="47" cy="5" r="0.75"/><circle cx="613" cy="17" r="1"/><circle cx="753" cy="93" r="1.6"/><circle cx="541" cy="-68" r="1"/><circle cx="320" cy="-37" r="0.75"/><circle cx="894" cy="-1" r="1.6"/><circle cx="329" cy="-72" r="1"/><circle cx="852" cy="-9" r="0.75"/><circle cx="1155" cy="105" r="0.75"/><circle cx="235" cy="121" r="0.75"/><circle cx="557" cy="8" r="0.75"/><circle cx="319" cy="75" r="0.75"/><circle cx="86" cy="75" r="1.6"/><circle cx="367" cy="-66" r="0.75"/><circle cx="325" cy="111" r="1"/><circle cx="1100" cy="-27" r="0.75"/><circle cx="914" cy="-29" r="1.6"/><circle cx="1141" cy="24" r="0.75"/><circle cx="857" cy="56" r="1"/><circle cx="484" cy="30" r="0.75"/><circle cx="221" cy="-58" r="0.75"/></g>
+ </g>
+ <g class="sunset">
+  <circle cx="426" cy="159" r="172" fill="url(#gleam)"/>
+  <circle cx="426" cy="159" r="36" fill="#fff5cf"/>
+ </g>
+ <g fill="#fff2db" opacity=".54" id="clouds">
+  <path d="M-80 111H214L179 106L146 107L127 101L102 101Q78 84 45 98L26 96L-13 107Z"/>
+  <path d="M245 170H460L409 166L375 167Q361 158 331 165L306 163Z"/>
+  <path d="M651 97H918L877 95L851 90L822 92Q793 75 761 88L743 85L713 93Z"/>
+  <path d="M134 67H318L284 62L244 63L224 60L191 64Z"/>
+  <path d="M505 133H733L674 128L642 129L619 124L578 128Z" opacity=".58"/>
+ </g>
+ <g class="birds"><g transform="translate(700 64)"><use class="gull" href="#flight"/></g><g transform="translate(746 48) scale(.77)"><use class="gull" href="#flight"/></g><g transform="translate(722 88) scale(.58)"><use class="gull" href="#flight"/></g></g>
+ <path fill="#586e7d" opacity=".56" d="M0 237V206L34 211L95 210L142 216L189 219L224 218L292 229L376 230L402 234L518 233L581 225L656 223L710 217L765 222L802 217L864 224L954 204L1200 201V242Z"/>
+ <path fill="#33586a" d="M0 241V227L33 221L88 228L127 226L158 232L214 236L281 237L368 238L428 240L566 237L608 231L668 232L724 229L788 233L882 225L1200 219V246Z"/>
+ <path fill="url(#ocean)" d="M0 240H1200V590H0Z"/>
+ <path class="night-water" fill="#061b35" opacity="0" d="M0 240H1200V590H0Z"/>
+ <path d="M0 240H1200" stroke="#ffe1b3" opacity=".55"/>
+ <g id="sunlight" fill="#ffe9ad"><path d="M376 277h5l-5 1h-5ZM328 354h8l-5 2h-8ZM492 388h25l-5 2h-25ZM401 308h25l-5 2h-25ZM419 331h27l-5 2h-27ZM414 363h17l-5 2h-17ZM352 382h17l-5 2h-17ZM420 339h28l-5 2h-28ZM436 335h28l-5 2h-28ZM450 293h18l-5 2h-18ZM549 385h5l-5 2h-5ZM428 364h21l-5 2h-21ZM385 272h18l-5 1h-18ZM350 343h5l-5 2h-5ZM482 310h27l-5 2h-27ZM398 252h5l-5 1h-5ZM413 249h27l-5 1h-27ZM374 355h25l-5 2h-25ZM397 243h10l-5 1h-10ZM383 332h29l-5 2h-29ZM363 301h17l-5 2h-17ZM397 248h22l-5 1h-22ZM389 343h26l-5 2h-26ZM495 320h14l-5 2h-14ZM524 373h20l-5 2h-20ZM485 286h13l-5 1h-13ZM415 252h20l-5 1h-20ZM468 279h25l-5 1h-25ZM452 245h9l-5 1h-9ZM462 288h22l-5 1h-22ZM413 272h29l-5 1h-29ZM443 381h27l-5 2h-27ZM501 354h13l-5 2h-13ZM368 355h15l-5 2h-15ZM452 271h16l-5 1h-16ZM389 289h12l-5 1h-12ZM355 359h25l-5 2h-25ZM433 255h9l-5 1h-9ZM416 308h10l-5 2h-10ZM482 331h16l-5 2h-16ZM363 380h14l-5 2h-14ZM526 370h10l-5 2h-10ZM406 322h20l-5 2h-20ZM455 284h12l-5 1h-12ZM435 296h26l-5 2h-26ZM430 293h23l-5 2h-23ZM450 284h20l-5 1h-20ZM407 339h18l-5 2h-18ZM343 331h25l-5 2h-25ZM399 338h17l-5 2h-17ZM421 268h13l-5 1h-13ZM395 343h27l-5 2h-27ZM430 275h27l-5 1h-27ZM398 266h15l-5 1h-15ZM413 326h15l-5 2h-15ZM357 329h28l-5 2h-28ZM402 316h15l-5 2h-15ZM400 258h22l-5 1h-22ZM492 364h22l-5 2h-22ZM361 346h27l-5 2h-27ZM492 300h28l-5 2h-28ZM413 302h25l-5 2h-25ZM314 383h18l-5 2h-18ZM414 268h23l-5 1h-23ZM469 285h21l-5 1h-21ZM464 305h24l-5 2h-24ZM434 250h23l-5 1h-23Z"/></g>
+ <g fill="none" stroke-linecap="round" stroke-width="1.7" stroke="#a5c4c6" opacity=".38"><path class="ripples" d="M618 279q11 -1 23 0M377 353q22 2 45 0M987 314q14 -1 29 0M54 433q19 0 39 0M515 440q29 0 58 0M946 325q13 1 26 0M906 320q12 0 24 0M720 408q24 2 48 0M573 287q17 2 35 0M728 389q18 2 36 0M776 457q27 1 55 0M771 245q5 0 10 0M-8 483q21 -1 42 0M325 403q24 1 48 0M1014 403q25 1 50 0M825 289q15 -1 31 0M2 312q19 -1 38 0M322 325q11 2 23 0M251 499q24 0 48 0M247 302q13 0 27 0M458 325q14 2 28 0M1049 291q12 1 24 0M701 319q10 1 20 0M-10 444q25 2 50 0M673 480q31 0 63 0M416 435q25 1 51 0M284 424q21 -1 42 0M680 241q5 1 11 0M207 402q25 -1 51 0M1119 399q21 1 42 0M1155 404q26 -1 53 0M478 279q12 -1 25 0M722 481q25 2 50 0M8 479q20 -1 41 0M1035 292q12 1 25 0M889 399q25 2 51 0M293 487q24 -1 49 0M532 499q32 -1 64 0M522 491q22 0 45 0M932 464q28 2 57 0M1080 375q19 2 39 0M672 381q23 2 46 0M172 451q22 -1 44 0M231 493q25 -1 50 0M356 250q16 0 32 0M443 460q23 2 46 0M881 444q21 2 43 0M604 284q13 -1 26 0M964 370q13 -1 27 0M543 242q7 -1 15 0M573 374q23 1 47 0M427 477q26 2 52 0M161 254q6 2 13 0M300 362q21 -1 42 0M15 448q27 1 54 0M637 384q16 -1 32 0M460 429q20 0 40 0M1009 496q32 0 64 0M830 410q16 2 33 0M823 418q19 1 39 0M352 441q20 -1 40 0M1149 320q16 2 32 0M731 367q12 1 25 0M168 418q17 1 35 0M1192 299q16 1 33 0M658 348q16 1 32 0M464 374q21 0 43 0M772 337q11 1 23 0M189 342q17 2 34 0M516 426q23 -1 46 0M229 282q11 1 22 0M686 404q26 1 52 0M588 340q14 1 29 0M357 482q24 1 48 0M177 252q9 1 19 0M1118 427q23 1 47 0M566 309q16 2 33 0M626 459q20 -1 40 0M1146 350q19 0 38 0M881 357q14 2 28 0M918 377q16 -1 33 0M333 272q5 1 11 0M1126 417q23 -1 46 0M517 380q22 0 45 0M788 302q10 0 21 0M498 436q19 1 38 0M836 342q11 -1 23 0M369 273q10 1 21 0M334 244q11 -1 22 0M985 353q23 -1 46 0M1152 425q24 2 49 0M787 472q26 1 52 0M216 413q20 1 41 0M765 271q14 1 29 0M1137 441q24 -1 49 0M60 488q25 -1 51 0M227 317q19 0 38 0M385 467q31 -1 63 0M711 399q19 0 39 0M652 278q17 2 35 0M966 397q22 -1 44 0M866 328q16 2 32 0M975 412q23 -1 47 0M838 285q7 0 15 0M647 381q18 -1 37 0M125 442q23 2 46 0M921 499q28 -1 56 0M827 315q21 -1 42 0"/></g>
+ <g fill="none" stroke-linecap="round" stroke-width="1.5" stroke="#05283e" opacity=".46"><path class="swell" d="M524 339q20 1 40 0M1012 423q20 1 41 0M203 383q24 0 49 0M510 435q21 2 43 0M369 305q9 2 18 0M866 274q8 -1 16 0M624 476q31 1 62 0M1054 488q25 0 50 0M12 348q13 2 26 0M905 241q9 -1 18 0M1199 335q22 1 44 0M622 282q13 1 27 0M640 310q15 0 30 0M340 275q6 2 13 0M951 455q23 0 46 0M816 406q16 0 32 0M614 433q23 -1 46 0M535 331q13 2 26 0M181 377q14 0 28 0M195 472q27 1 54 0M1052 316q17 0 35 0M1025 341q15 1 31 0M702 273q18 -1 36 0M911 249q14 2 28 0M287 354q20 0 41 0M454 497q25 1 50 0M525 389q23 -1 47 0M124 502q32 1 64 0M603 488q31 1 62 0M785 474q31 0 63 0M107 282q16 0 32 0M1178 274q9 2 18 0M880 269q6 0 13 0M395 484q25 2 51 0M1127 399q20 0 41 0M22 381q16 1 33 0M132 375q19 2 39 0M1017 277q17 0 35 0M1174 359q18 0 37 0M1004 331q13 1 26 0M1117 289q12 1 25 0M189 249q10 -1 20 0M789 312q19 -1 38 0M587 466q28 2 56 0M127 335q21 0 43 0M714 383q15 -1 30 0M44 447q23 -1 46 0M378 384q21 -1 43 0M251 440q23 1 47 0M337 356q12 0 25 0M406 309q11 2 22 0M126 461q23 2 47 0M74 489q21 1 43 0M98 263q8 1 16 0M216 488q31 2 63 0M238 296q9 0 19 0M941 423q24 0 49 0M565 314q14 2 28 0M359 246q9 2 19 0M157 372q17 -1 35 0M825 252q13 -1 26 0M722 417q16 1 32 0M1160 306q12 -1 25 0M910 362q12 1 25 0M1007 394q17 2 34 0M717 371q13 2 27 0M-28 354q12 0 24 0M6 304q10 0 20 0M627 365q15 1 31 0M691 438q19 0 38 0M283 292q16 -1 33 0M78 267q16 0 33 0M569 319q18 2 37 0M757 396q24 -1 48 0M125 318q9 0 18 0M1068 344q21 1 43 0M1127 413q16 -1 32 0M-9 413q26 1 53 0M842 347q14 1 29 0M509 396q16 1 33 0M32 486q30 1 60 0M218 407q26 0 53 0M472 457q22 2 44 0M335 467q20 -1 40 0M395 434q22 2 44 0M1149 374q16 0 32 0M330 452q22 1 45 0M310 492q32 0 64 0M92 322q21 2 43 0M895 450q30 1 60 0M156 417q23 0 47 0M732 277q15 0 30 0M1185 379q16 2 32 0M1062 379q22 0 44 0M1010 458q30 1 60 0M509 441q21 1 42 0M4 284q17 2 35 0M537 259q15 2 30 0M999 418q19 0 39 0M697 471q25 2 51 0M243 264q12 0 25 0M-8 254q10 1 21 0M816 292q16 -1 33 0M812 501q32 -1 64 0M277 379q22 -1 44 0M1021 346q13 -1 27 0M570 317q16 -1 33 0M485 406q23 -1 46 0"/></g>
+ <g fill="#112f3f" opacity=".73"><path d="M662 237H691L683 241H668Z"/><path d="M678 205V235H664ZM681 214V235H690Z" fill="#fff6df"/></g>
+ <!-- Island silhouette, dock and granite light -->
+ <g stroke-linejoin="round">
+  <path d="M835 261L852 255L880 254L891 246L919 243L951 229L977 222L1021 225L1069 222L1086 218L1118 222L1152 215L1200 219V266L1114 270L1072 268L1028 273L971 267L916 270Z" fill="#172f39"/>
+  <path d="M878 250L918 243L951 227L994 223L1037 216L1062 221L1097 211L1137 217L1168 211L1200 219V246L1146 247L1122 253L1051 246L994 252L964 241L932 246Z" fill="#56674d"/>
+  <path d="M890 246L951 226L1018 220L1145 218L1200 221V224L1056 226L1019 232L964 229Z" fill="#c4aa66"/>
+  <use href="#grass" transform="translate(965 227) scale(.9)"/><use href="#grass" transform="translate(988 224) scale(.7)"/>
+  <use href="#pine" transform="translate(1133 219) scale(.72)"/><use href="#pine" transform="translate(1150 218) scale(.95)"/><use href="#pine" transform="translate(1166 220) scale(.63)"/>
+  <use href="#grass" transform="translate(1184 221) scale(1.5)"/><use href="#grass" transform="translate(1108 227) scale(.95)"/>
+  <path d="M905 262L915 251L931 249L949 257L963 247L982 250L1005 259L1028 247L1057 248L1095 261L1148 251L1162 254L1190 244L1200 249V258L1170 257L1159 264L1112 263L1073 266L1052 258L1011 267L968 257Z" fill="#40515a"/>
+  <path d="M916 251L929 248L943 252L926 251ZM952 248L964 244L977 248L965 247ZM1036 247L1059 245L1077 251L1052 249ZM1114 258L1148 247L1164 251L1147 250Z" fill="#c39b6b"/>
+  <path d="M960 221Q1018 208 1091 220V234Q1030 244 960 232Z" fill="#776354" stroke="#443c39"/>
+  <path d="M959 221Q1010 232 1091 220" fill="none" stroke="#dabb8a" stroke-width="5"/>
+  <g transform="translate(1029 0)">
+   <path d="M-17 101H17L28 218Q-1 226 -28 218Z" fill="url(#tower)" stroke="#37404a" stroke-width="1.5"/>
+   <path d="M-18 118Q0 122 18 118M-19 133Q0 137 19 133M-20 148Q0 152 20 148M-22 163Q0 167 22 163M-24 179Q0 182 24 179M-25 196Q0 200 26 196" fill="none" stroke="#665b52" opacity=".45"/>
+   <path d="M-6 222V202Q0 194 6 202V222M-3 134V125H3V134M-3 170V161H3V170" fill="#253a46"/>
+   <path d="M-21 105H21L26 97H-26Z" fill="#39424b"/>
+   <g fill="none" stroke="#1c3444" stroke-width="1.6">
+    <path d="M-26 99V84H26V99M-19 99V84M-11 99V84M-3 99V84M5 99V84M13 99V84M20 99V84M-26 90H26"/>
+    <path d="M0 54V27" stroke-width="2.2"/>
+   </g>
+   <rect x="-16" y="57" width="32" height="41" fill="#233b49"/>
+   <path d="M-18 59Q-17 45 0 42Q17 45 18 59Z" fill="#8a4339" stroke="#1c3444" stroke-width="2"/>
+   <path d="M-15 58Q-13 47 -2 46L-8 58Z" fill="#d28960"/>
+   <path d="M-14 63H14V82H-14Z" fill="#ffc974"/>
+   <path d="M-21 59H21M-29 98H29" stroke="#172f40" stroke-width="4"/>
+   <circle cy="40" r="3.6" fill="#1b3443"/>
+   <g id="lamp" opacity=".25">
+    <circle cy="72" r="62" fill="url(#halo)"/>
+    <path class="beam" d="M0 72L-910 -4V148Z" fill="url(#luminous)"/>
+    <circle cy="72" r="8" fill="#fffee6"/>
+   </g>
+   <path d="M-7 62V84M6 62V84M-15 72H15" stroke="#263846" stroke-width="1.7"/>
+  </g>
+  <g stroke="#523f31" stroke-width="4"><path d="M882 271V244M904 269V244M932 260V244M958 247V229"/><path d="M879 251H938L969 230" fill="none" stroke-width="6"/></g>
+  <path d="M879 248H938L969 227" fill="none" stroke="#ffd899" stroke-width="2.4"/>
+  <use href="#fountain" transform="translate(978 272)"/><use href="#fountain" transform="translate(1166 275) scale(.74)"/>
+ </g>
+ <g id="buoy" transform="translate(576 304)">
+  <g class="bell"><path d="M-8 -5L-3 -36H3L8 -5Z" fill="none" stroke="#812f25" stroke-width="3"/><path d="M-8 -12H8L10 -5H-10ZM-15 -6H15L11 0H-11Z" fill="#c25838"/><circle cy="-38" r="3" fill="#ffe5a9"/></g>
+  <use href="#fountain" transform="scale(.45 1)"/>
+ </g>
+ <!-- The cutter and its wake -->
+ <g transform="translate(170 322)"><g id="sailing">
+  <g class="keel">
+   <g class="wake" opacity=".1" fill="none" stroke="#c1dee0" stroke-linecap="round">
+    <path d="M-23 -1Q-81 1 -147 18M-56 7L-98 16M-63 3L-129 10" stroke-width="2"/>
+    <path d="M-45 7L-76 14M-34 4L-67 9M-110 15L-154 27" stroke-width="3"/>
+   </g>
+   <g class="yawl">
+    <g stroke="#3b3b36" stroke-width="1.5" fill="none"><path d="M-80 -21L-8 -143L84 -19M-8 -154V-16" stroke-width="1.8"/><path d="M-73 -18V-31M-50 -20V-29M56 -17V-33M74 -22V-36M-73 -31Q8 -22 74 -36"/></g>
+    <path class="pennant" d="M-8 -151Q-17 -155 -34 -147L-8 -144Z" fill="#af4b36"/>
+    <path d="M-12 -140Q-24 -108 -72 -45L-12 -41Z" fill="url(#canvas-light)" stroke="#8e785d"/>
+    <path d="M-3 -134Q37 -96 69 -37Q40 -45 4 -32Q10 -79 -3 -134Z" fill="url(#canvas-light)" stroke="#a28263"/>
+    <path d="M-26 -105L-11 -103M-39 -82L-12 -80M-56 -61L-13 -59M3 -97L28 -100M6 -75L44 -80M7 -55L59 -58" fill="none" stroke="#c8b38d" stroke-width="1.2"/>
+    <path d="M-75 -44L-8 -40" stroke="#654b32" stroke-width="3"/>
+    <path d="M-41 -21L-35 -29L4 -30L19 -21Z" fill="#ffefca"/>
+    <path d="M-29 -25H-9M-5 -25H4" stroke="#2d535e" stroke-width="3"/>
+    <path d="M-79 -22Q4 -16 87 -26L62 -3Q53 2 -45 0L-68 -7Z" fill="#103247" stroke="#142d3b" stroke-width="2"/>
+    <path d="M-79 -23Q2 -17 88 -27" stroke="#f9d388" stroke-width="4" fill="none"/>
+    <path d="M-65 -8Q-15 -3 67 -10" stroke="#fcf1d2" stroke-width="2" fill="none"/>
+    <path d="M-54 -2Q-15 2 58 -3" stroke="#b96646" stroke-width="3" fill="none"/>
+    <g fill="#ffe6b6"><circle cx="28" cy="-15" r="2"/><circle cx="41" cy="-16" r="2"/><circle cx="54" cy="-17" r="2"/></g>
+   </g>
+   <path d="M-83 0L-38 1L-12 4L26 1L73 0M-61 7H-19M-36 12H7M32 7H60" stroke="#eff7e6" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+  </g>
+ </g></g>
+ <g fill="#493528"><path d="M0 286H86V298H0Z"/><path d="M0 283H88V287H0Z" fill="#d39d6b"/><use href="#post" transform="translate(73 333) scale(1.65)"/><use href="#post" transform="translate(15 336) scale(1.65)"/><path d="M15 277Q44 309 73 275" fill="none" stroke="#9d7960" stroke-width="3"/></g>
+ <!-- A resident seal just off the bow -->
+ <g transform="translate(787 373)">
+  <g class="seal-pup" opacity="0">
+   <path d="M-23 0Q-22 -11 -20 -14Q-24 -43 -1 -44Q20 -43 19 -20Q27 -12 25 0Z" fill="#52656c" stroke="#183b4c" stroke-width="2"/>
+   <path d="M-18 -16Q-11 -23 -4 -19Q5 -23 12 -15Q13 -5 3 -3L-12 -4Q-20 -8 -18 -16Z" fill="#adac99"/>
+   <g fill="#081f2d"><circle cx="-13" cy="-25" r="3.6"/><circle cx="7" cy="-25" r="3.6"/><path d="M-8 -17Q-5 -21 0 -17L-4 -13Z"/></g>
+   <g stroke="#fff9e7" stroke-linecap="round"><path d="M-13 -26h.6M7 -26h.6" stroke-width="2"/><path d="M-11 -13L-32 -17M-11 -11H-30M-10 -9L-29 -4M2 -14L25 -20M2 -11L24 -12M3 -9L23 -5"/></g>
+  </g>
+  <g class="rings" opacity="0" fill="none" stroke="#e5dfb8" stroke-width="1.6"><ellipse cy="1" rx="36" ry="4.5"/><ellipse cy="2" rx="50" ry="8"/></g>
+ </g>
+</svg>
+          <canvas hidden id="film" width="1200" height="500" aria-hidden="true"></canvas>
+        </div>
+        <div id="logbook" hidden>
+          <div class="rail">
+            <span id="timecode" aria-hidden="true">0:00</span>
+            <input id="position" type="range" min="0" max="1000" step="1" value="0" aria-label="Position in the lighthouse run" aria-valuetext="0:00 of 0:24, Departure">
+            <span aria-hidden="true">0:24</span>
+          </div>
+          <div class="stops" role="group" aria-label="Choose a moment in the crossing">
+            <button type="button" data-point="0" aria-current="step">Departure</button>
+            <button type="button" data-point=".415">The seals</button>
+            <button type="button" data-point=".715">The beacon</button>
+            <button type="button" data-point="1">Arrival</button>
+          </div>
+        </div>
+        <p class="sr" id="voyage-status" role="status" aria-atomic="true"></p>
+      </div>
+    </section>
 
-.hero{background:#243c3d}.hero-photo{object-position:50% 53%}.hero-shade{background:linear-gradient(90deg,rgba(7,24,27,.69),rgba(7,24,27,.61) 36%,rgba(7,24,27,.54) 54%,rgba(7,24,27,.04) 73%),linear-gradient(0deg,rgba(4,18,22,.46),transparent 25%,transparent 76%,rgba(4,18,22,.28))}.hero h1{font-size:clamp(70px,7.6vw,141px)}.aerial-credit{font:500 10px/1.5 var(--sans);color:#c3cfc7;text-align:center}.plate figcaption{flex-wrap:wrap;column-gap:16px;row-gap:3px}
-@media(max-width:620px){.hero-photo{object-position:50% 33%}.hero-shade{background:linear-gradient(0deg,rgba(4,20,24,.88),rgba(4,20,24,.64) 23%,rgba(4,20,24,.04) 57%,transparent 72%,rgba(4,20,24,.34))}.hero h1{font-size:clamp(54px,11.8vw,75px)}footer{flex-wrap:wrap;gap:12px}.aerial-credit{flex-basis:100%;order:3;text-align:left;font-size:9px}}
+    <section id="gatherings" tabindex="-1" class="occasions" aria-labelledby="events-title">
+      <div class="frame occasion-layout">
+        <div class="occasion-copy">
+          <p class="label">Gatherings</p>
+          <h2 id="events-title">One island.<br><em>One guest list.</em></h2>
+          <div class="stories">
+            <details name="occasion" data-id="wedding" open>
+              <summary>Weddings</summary>
+              <p>Exchange vows by the water, then follow the garden path to dinner beneath sailcloth. The island would be yours for the evening.</p>
+            </details>
+            <details name="occasion" data-id="concert">
+              <summary>Live music</summary>
+              <p>As the sun sets, take a seat on the lawn. The proposed summer series would bring six to eight performances to the foot of the lighthouse.</p>
+            </details>
+            <details name="occasion" data-id="dusk">
+              <summary>After dark</summary>
+              <p>A DJ takes the lighthouse terrace. Guests can dance on the lawn or join friends at candlelit tables just beyond the dance floor.</p>
+            </details>
+            <details name="occasion" data-id="beacon">
+              <summary>Private gatherings</summary>
+              <p>Welcome clients for a private dinner, host a benefit or bring friends together in the gardens. Your party would have the island to itself.</p>
+            </details>
+          </div>
+          <p class="note">The proposed 2027 season is subject to approvals. Dates and performers are still to come.</p>
+        </div>
+        <figure class="occasion-photo">
+          <img data-backup="backup/wedding.jpg" src="images/wedding.jpg" srcset="images/wedding-800.jpg 800w, images/wedding-1200.jpg 1200w, images/wedding.jpg 1804w" sizes="(max-width: 832px) 96vw, 72vw" width="1804" height="872" alt="A table set with roses and blue hydrangeas for a wedding by the water." loading="lazy" decoding="async">
+          <figcaption>Artist’s rendering</figcaption>
+        </figure>
+      </div>
+    </section>
 
+    <section id="gallery" tabindex="-1" class="gallery paper" aria-labelledby="gallery-title">
+      <div class="frame">
+        <div class="gallery-title">
+          <div><p class="label">Gallery</p>
+            <h2 id="gallery-title">Island <em>glimpses.</em></h2>
+          </div>
+          <p class="note">From the first toast on board to the last set on the lawn. The gardens, landing and events are artist’s renderings.</p>
+        </div>
+        <div class="gallery-grid">
+          <a href="images/island.jpg" data-note="Artist’s rendering" aria-label="Golden hour — enlarge image">
+            <figure><div><img data-backup="backup/island.jpg" src="images/island-tile-440.jpg" srcset="images/island-tile-440.jpg 440w, images/island-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 90vw, (max-width: 832px) 44vw, 29vw" alt="Aerial view of the lighthouse, a yacht at the pier and a sailcloth tent on the island lawn." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>Golden hour</figcaption></figure>
+          </a>
+          <a href="images/seals.jpg" data-note="The shallows" aria-label="The residents — enlarge image">
+            <figure><div><img data-backup="backup/seals.jpg" src="images/seals-tile-440.jpg" srcset="images/seals-tile-440.jpg 440w, images/seals-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 44vw, 29vw" alt="Seals drift above the rocks in the clear shallows." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>The residents</figcaption></figure>
+          </a>
+          <a href="images/wedding.jpg" data-note="Artist’s rendering" aria-label="Beneath sailcloth — enlarge image">
+            <figure><div><img data-backup="backup/wedding.jpg" src="images/wedding-tile-440.jpg" srcset="images/wedding-tile-440.jpg 440w, images/wedding-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 44vw, 29vw" alt="A table set with roses and blue hydrangeas for a wedding by the water." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>Beneath sailcloth</figcaption></figure>
+          </a>
+          <a href="images/concert.jpg" data-note="Artist’s rendering" aria-label="On the lawn — enlarge image">
+            <figure><div><img data-backup="backup/concert.jpg" src="images/concert-tile-440.jpg" srcset="images/concert-tile-440.jpg 440w, images/concert-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 44vw, 29vw" alt="A vocalist and musicians perform for a seated audience by the lighthouse." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>On the lawn</figcaption></figure>
+          </a>
+          <a href="images/toast.jpg" data-note="On board" aria-label="The first toast — enlarge image">
+            <figure><div><img data-backup="backup/toast.jpg" src="images/toast-tile-440.jpg" srcset="images/toast-tile-440.jpg 440w, images/toast-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 44vw, 29vw" alt="Champagne pours into a coupe as the sun sets over the water." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>The first toast</figcaption></figure>
+          </a>
+          <a href="images/dusk.jpg" data-note="Artist’s rendering" aria-label="The last set — enlarge image">
+            <figure><div><img data-backup="backup/dusk.jpg" src="images/dusk-tile-440.jpg" srcset="images/dusk-tile-440.jpg 440w, images/dusk-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 44vw, 29vw" alt="A DJ plays from the lighthouse terrace above candlelit tables." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>The last set</figcaption></figure>
+          </a>
+          <a href="images/yacht.jpg" data-note="Artist’s rendering" aria-label="The landing — enlarge image">
+            <figure><div><img data-backup="backup/yacht.jpg" src="images/yacht-tile-440.jpg" srcset="images/yacht-tile-440.jpg 440w, images/yacht-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 44vw, 29vw" alt="A white yacht beside the teak pier, with the garden pavilion beyond." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>The landing</figcaption></figure>
+          </a>
+          <a href="images/beacon.jpg" data-note="Artist’s rendering" aria-label="In the gardens — enlarge image">
+            <figure><div><img data-backup="backup/beacon.jpg" src="images/beacon-tile-440.jpg" srcset="images/beacon-tile-440.jpg 440w, images/beacon-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 44vw, 29vw" alt="A path through hydrangeas leads to the lighthouse at sunset." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>In the gardens</figcaption></figure>
+          </a>
+          <a href="images/from-the-deck.jpg" data-note="On the water" aria-label="The crossing — enlarge image">
+            <figure><div><img data-backup="backup/from-the-deck.jpg" src="images/from-the-deck-tile-440.jpg" srcset="images/from-the-deck-tile-440.jpg 440w, images/from-the-deck-tile-800.jpg 800w" sizes="(max-width: 368px) 90vw, (max-width: 640px) 44vw, (max-width: 832px) 90vw, 29vw" alt="A guest watches the setting sun from the stern of a boat." width="440" height="321" loading="lazy" decoding="async"></div>
+            <figcaption>The crossing</figcaption></figure>
+          </a>
+        </div>
+        <noscript>
+          <details class="small-photos">
+            <summary>Open smaller images</summary>
+            <ul>
+                <li><a href="backup/island.jpg">Golden hour</a></li>
+                <li><a href="backup/seals.jpg">The residents</a></li>
+                <li><a href="backup/wedding.jpg">Beneath sailcloth</a></li>
+                <li><a href="backup/concert.jpg">On the lawn</a></li>
+                <li><a href="backup/toast.jpg">The first toast</a></li>
+                <li><a href="backup/dusk.jpg">The last set</a></li>
+                <li><a href="backup/yacht.jpg">The landing</a></li>
+                <li><a href="backup/beacon.jpg">In the gardens</a></li>
+                <li><a href="backup/from-the-deck.jpg">The crossing</a></li>
+            </ul>
+          </details>
+        </noscript>
+      </div>
+    </section>
 
-:root{--cream:#f5eee0;--navy:#191e22;--gold:#e3c498;--muted:#535753}
-.bar{padding-block:24px}.bar:after{background:#f8ecd845}.bar .wordmark{font-size:clamp(28px,2.6vw,44px)}.bar nav a:last-child{border:1px solid #f4e8d591;border-radius:30px;padding:10px 17px;letter-spacing:.12em}.bar nav a:last-child:hover{background:#ffffff16;text-decoration:none}
-.hero{height:94svh;min-height:660px;max-height:1080px;background:#111d22}.hero-photo{object-position:58% 46%}.hero-shade{background:linear-gradient(0deg,#0c181fe8 0%,#10191f55 28%,transparent 58%),linear-gradient(90deg,#0d151c86 0%,#11151a29 39%,transparent 63%),linear-gradient(180deg,#0f17255e,transparent 20%)}
-.hero-copy{bottom:clamp(104px,13%,170px)}.hero h1{font-size:clamp(92px,8.8vw,175px);line-height:.79;letter-spacing:-.059em;margin:24px 0}.hero h1 em{color:#f2ddba}.hero-detail{font:500 clamp(16px,1.55vw,25px)/1.35 var(--serif);color:#f9f2e6}.hero-foot{bottom:22px;padding-top:12px}.hero-foot .figure-note{color:#f3e8d8;font-size:9px;letter-spacing:.13em}.hero-foot .figure-note b{color:#f2ce92}.hero .eyeline{color:#fff1db;text-shadow:0 1px 6px #17141280}
-.journal{padding:clamp(65px,6.8vw,115px) var(--edge) clamp(64px,7vw,112px)}.journal-head{margin:0 auto;max-width:1170px}.journal h2{font-size:clamp(57px,6.3vw,104px);line-height:.88;margin:18px 0}.plates{max-width:1170px;margin:clamp(30px,4.4vw,70px) auto 0;grid-template-columns:1.38fr .82fr;gap:clamp(35px,6.5vw,105px)}.study{width:100%}.study picture{aspect-ratio:906 / 593}.seals{margin-top:clamp(42px,5.8vw,94px)}.seals picture{aspect-ratio:1.55}.plate figcaption{gap:14px}.plate figcaption span{color:#6b5845}
-.invite{background:#17252a;color:#f4ebdd;border:0}.invite .eyeline{color:#d8ba8e}.invite p:not(.eyeline){color:#dacfc0}.invite .introduce{background:#e8cd9d;color:#162329;border:0;padding:14px 19px;font-size:13px;transition:background .2s}.invite .introduce span{color:inherit}.invite .introduce:hover{background:#f7ddb4}.invite .sealmark{color:#cdb081}.invite-inner{max-width:940px}.invite h2{margin-top:16px}footer{border-top:1px solid #e4c59d30;background:#17252a;color:#e1d4bd}
-@media(max-width:800px) and (min-width:621px){.hero h1{font-size:84px}.hero-photo{object-position:65% 42%}.hero{height:87svh;min-height:630px}}
-@media(max-width:620px){.bar{padding:15px var(--edge)}.bar .wordmark{font-size:25px}.bar nav a:last-child{padding:7px 10px}.hero{height:min(90svh,810px);min-height:610px;max-height:none}.hero picture{height:73%}.hero-photo{height:100%;object-position:61% center}.hero-shade{background:linear-gradient(0deg,#111d22 0%,#111d22 25%,#111d22ee 30%,#111d22a3 38%,transparent 54%),linear-gradient(180deg,#0c162282,transparent 21%)}.hero-copy{bottom:84px}.hero h1{font-size:clamp(66px,15vw,90px);line-height:.81;margin:18px 0 16px;letter-spacing:-.045em}.hero-detail{font-size:18px}.hero-foot{bottom:14px;padding-top:9px}.hero-foot .figure-note{font-size:7px;letter-spacing:.06em}.hero .eyeline{font-size:8px}.journal h2{font-size:clamp(48px,12vw,69px)}.plates{grid-template-columns:1fr;gap:36px}.study{width:93%;margin:0}.study picture{aspect-ratio:770/593}.seals{margin:0 0 0 15%}.seals picture{aspect-ratio:1.35}.invite{padding-block:54px}.invite h2{font-size:60px}}
-@media(prefers-reduced-motion:reduce){.invite .introduce{transition:none}}
-
-
-html { scroll-behavior:auto }
-.bar{background:linear-gradient(#10171cda,#10171caa)}
-.hero-copy{right:auto;max-width:calc(100% - 2 * var(--edge));z-index:1;background:linear-gradient(90deg,#101a20c4,#101a20bd);padding:.8rem 1.1rem 1rem;border-left:1px solid #e6cca3}
-.hero-foot{background:#101a20c9;padding:.35rem .6rem;align-items:center}.hero .eyeline span{opacity:1}
-.hero h1{line-height:.94;margin:.15em 0}.hero .eyeline,.hero-foot .figure-note,nav a,.down,.foot-up,.plate figcaption span{font-size:.6875rem;line-height:1.5}
-.hero-detail,.invite p:not(.eyeline),.journal .dek,.plate>p,dialog p:not(.eyeline){font-size:1rem;line-height:1.6}
-.bar a,.foot-brand,.foot-up,.down{min-height:44px;display:inline-flex;align-items:center}.foot-up,.down{justify-content:center}
-button,.close,.dialog-inner input{min-height:44px}.close{min-width:44px}.dialog-inner label{font-size:.94rem}.dialog-inner input{border-bottom:2px solid #5e665e}.dialog-inner .field-error{display:block;font-size:.88rem;line-height:1.5;color:#842f1c;margin-top:4px}.dialog-inner h2{padding-right:15px}dialog{overscroll-behavior:contain}
-:where(a,button,input,[tabindex]):focus-visible,.dialog-inner input:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #142e39}.skip{z-index:9}.skip:focus{transform:none}section:focus,main:focus{outline-offset:-4px}
-@media (max-width:620px){.bar{gap:7px}.bar nav a:last-child{font-size:.625rem}.bar .wordmark{font-size:clamp(20px,6vw,27px)}.hero-copy{background:none;border:0;padding:0;bottom:6rem}.hero-shade{background:linear-gradient(0deg,#111d22 0%,#111d22 30%,#111d22f6 36%,#111d229c 47%,transparent 59%),linear-gradient(180deg,#0c162282,transparent 21%)}.hero-foot{flex-wrap:wrap;gap:1px 12px;padding:.2rem .4rem}.hero-foot .figure-note{font-size:.625rem}.hero h1{font-size:clamp(3.6rem,14.5vw,5.6rem)}.hero .eyeline{font-size:.6875rem}.journal .dek,.plate>p{font-size:.95rem}.hero-foot .down{min-height:36px}.invite .introduce{font-size:.94rem}}
-@media(max-width:380px){:root{--edge:16px}.hero-foot .figure-note{font-size:.59rem}.hero-foot{align-content:center}.hero-copy{bottom:7rem}}
-@media (forced-colors:active){.hero{background:Canvas}.hero-copy,.bar,.hero-foot{background:Canvas;color:CanvasText}.hero h1 em,.hero-detail,.hero-foot .figure-note{color:CanvasText}.introduce,.bar nav a,.dialog-inner input{border:1px solid ButtonText}:focus-visible{outline:3px solid Highlight!important}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
-
-
-.bar .wordmark{gap:8px;padding:4px 12px 4px 5px;background:#f5f4ec;border-radius:32px;max-width:55%}.brand-seal{display:block;width:42px;height:42px;flex:none;border-radius:50%}.brand-word{display:block;width:clamp(98px,12vw,175px);height:auto;max-width:calc(100% - 50px)}.sealmark{width:min(265px,100%)}.sealmark img{display:block;width:100%;height:auto}.invite-inner{grid-template-columns:1fr 1.65fr}.invite-inner .sealmark{margin-inline:auto}@media(max-width:620px){.invite-inner{grid-template-columns:1fr}.invite-inner .sealmark{margin:0;width:154px}.brand-seal{width:34px;height:34px}.bar .wordmark{gap:4px;padding:4px 8px 4px 4px;max-width:57%}.brand-word{width:110px;max-width:calc(100% - 38px)}}
-
-
-@media(max-width:620px){.hero{display:flex;flex-direction:column;justify-content:flex-end;gap:.9rem;height:auto;min-height:max(610px,90svh);padding:clamp(250px,48svh,475px) var(--edge) .75rem}.hero-copy,.hero-foot{position:relative;inset:auto;max-width:none;z-index:1}.hero-copy{margin:0}.hero-foot{margin:0}.hero-photo{object-position:61% center}.hero .figure-note{overflow-wrap:anywhere}.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.1rem,12vw,5rem);letter-spacing:-.055em}.hero-detail{font-family:Georgia,serif}.bar nav,.bar nav a,.hero .eyeline,.hero .down,.hero .figure-note{font-family:Arial,sans-serif}.journal,.invite{content-visibility:auto;contain-intrinsic-size:auto 780px}}
-
-
-.lantern-fx{position:absolute;inset:0;pointer-events:none;width:100%;height:100%;overflow:hidden;opacity:0}.lamp-fan,.lamp-star{opacity:0}.chart-spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:1.6rem 4vw;align-items:end}.crossing-card{align-self:center;color:#244749;padding:12px 16px 14px;border-block:1px solid #b4a489;background:#f2eddf}.crossing-head,.chart-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}.chart-label,.chart-foot span{font:500 .67rem/1.45 var(--sans);letter-spacing:.13em;text-transform:uppercase}.chart-label{color:#644e3a}.crossing-chart{display:block;width:100%;height:auto}.chart-foot{gap:8px}.chart-foot i{height:1px;background:#c6b8a0;flex:1}.chart-foot span{letter-spacing:.085em}.sail-control{display:inline-flex;align-items:center;gap:6px;min-height:36px;min-width:92px;justify-content:center;border:1px solid #948168;background:transparent;color:#294c4d;border-radius:24px;padding:5px 10px;font:500 .75rem/1.1 var(--sans)}.sail-control svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.sail-control:hover,.sail-control:focus-visible{background:#e6dfca}.boat-track{transform:translate(264px,43px)}
-.letter-glyph{width:25px;height:23px;overflow:visible;flex:none;color:inherit;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}.letter-paper{fill:#fffcf2}.letter-case,.letter-flap{fill:#e8cd9d}.letter-flap{transform-box:fill-box;transform-origin:50% 0%}.eyeline .letter-glyph{width:28px;height:26px;color:#736148}.eyeline .letter-case,.eyeline .letter-flap{fill:#f3ebdd}.introduce .letter-glyph{margin-left:4px}
-@media(max-width:800px){.chart-spread{grid-template-columns:1fr;gap:22px}.crossing-card{width:min(100%,330px)}}@media(max-width:620px){.lantern-fx{height:73%}.crossing-card{padding:8px 13px 12px}.sail-control{min-height:44px}.chart-label,.chart-foot span{font-size:.65rem}}
-@media(prefers-reduced-motion:no-preference){
- .lantern-fx.ready{opacity:1}.ready .lamp-fan{animation:lampSweep 2.8s .15s ease-in-out 1 both}.ready .lamp-star{animation:lampGlimmer 2.8s .15s ease-in-out 1 both}
- .underway .boat-track{animation:crossWater 3.8s ease-in-out 1 both}.underway .boat-rock{animation:boatRock 1.25s ease-in-out 3}
- #open-intro:is(:hover,:focus-visible) .letter-flap,dialog[open] #entry .letter-flap{animation:liftFlap .65s ease-out both}
- #open-intro:is(:hover,:focus-visible) .letter-paper,dialog[open] #entry .letter-paper{animation:liftPaper .72s ease-out both}
- dialog[open] .dialog-inner{animation:openLetter .32s cubic-bezier(.2,.75,.25,1) both}#finished:not([hidden]) .eyeline i{animation:inkRule .45s ease-out both;transform-origin:left}
- @keyframes lampSweep{0%,100%{opacity:0;transform:rotate(8deg) scaleX(.65)}45%{opacity:.62}80%{opacity:.24}100%{transform:rotate(-7deg) scaleX(1)}}@keyframes lampGlimmer{0%,100%{opacity:0;transform:scale(.55)}45%{opacity:.87;transform:scale(1)}73%{opacity:.4;transform:scale(.8)}}
- @keyframes crossWater{0%{transform:translate(28px,50px)}30%{transform:translate(96px,46px)}65%{transform:translate(180px,39px)}100%{transform:translate(264px,43px)}}@keyframes boatRock{0%,100%{transform:rotate(0)}30%{transform:translateY(-1.4px) rotate(-3deg)}70%{transform:translateY(.8px) rotate(2deg)}}
- @keyframes liftFlap{0%{transform:scaleY(1)}100%{transform:scaleY(-.64)}}@keyframes liftPaper{0%,35%{transform:translateY(0)}100%{transform:translateY(-4px)}}@keyframes openLetter{from{transform:translateY(8px) rotate(-.5deg)}to{transform:none}}@keyframes inkRule{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
-}
-@media(prefers-reduced-motion:reduce){.sail-control,.lantern-fx{display:none}.boat-track{transform:translate(264px,43px)}}@media(forced-colors:active){.lantern-fx{display:none}.crossing-card,.sail-control{border-color:ButtonText}.letter-glyph path{fill:Canvas;stroke:CanvasText}}
-
-
-.weather-layer,.dock-wake{pointer-events:none}.weather-layer{position:absolute;inset:0;overflow:hidden}.sunwater{position:absolute;left:1.2%;top:26%;width:clamp(90px,13vw,185px);height:auto;fill:none;stroke:#fff0c0;stroke-width:1.7;stroke-linecap:round}.shine-a,.shine-b,.wake-a,.wake-b{opacity:0;transform-box:fill-box;transform-origin:center}.tide-frame{position:relative;overflow:hidden;isolation:isolate}.dock-wake{position:absolute;fill:none;stroke-linecap:round;stroke-linejoin:round;left:2%;top:26%;width:25%;stroke:#f6f1da;stroke-width:2}.tide-switch{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:5px 12px;border:1px solid #dfcca182;border-radius:24px;color:#fff3dc;background:#17252a;font:500 .72rem/1.25 var(--sans);letter-spacing:.02em;white-space:nowrap}.tide-switch:hover{background:#34494b}.tide-switch svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.tide-switch .play-wedge{display:none;fill:currentColor;stroke:none}.tides-paused .tide-switch .pause-bars{display:none}.tides-paused .tide-switch .play-wedge{display:block}.hero-foot .tide-switch{margin-right:auto}.tides-paused .sail-control{visibility:hidden}
-@media(max-width:620px){.weather-layer{height:73%}.sunwater{left:auto;right:-2%;top:70%;width:29%}.dock-wake{left:0;top:27%;width:26%}.tide-switch{font-size:.7rem;padding:5px 9px}.hero-foot .tide-switch{margin-right:0}.hero-foot .figure-note{flex-basis:100%;text-align:right}.hero-foot{column-gap:6px}footer{flex-wrap:wrap;gap:8px 15px}}
-@media(prefers-reduced-motion:no-preference){
- .tide-active .shine-a{animation:sunThread 4.6s ease-in-out -1.7s infinite}.tide-active .shine-b{animation:sunThread 5.8s ease-in-out -3.1s infinite}
- .tide-active .wake-a{animation:trailingWake 5.2s ease-out -.6s infinite}.tide-active .wake-b{animation:trailingWake 5.2s ease-out -3.2s infinite}
- @keyframes sunThread{0%,100%{opacity:.04;transform:translateX(-4px) scaleX(.72)}50%{opacity:.8;transform:translateX(3px) scaleX(1.08)}}
- @keyframes trailingWake{0%{opacity:0;transform:translate(8px,-4px) scale(.64)}22%{opacity:.73}88%{opacity:.11}100%{opacity:0;transform:translate(-13px,10px) scale(1.15)}}
-}
-
-html.tides-paused *,html.tides-paused *::before,html.tides-paused *::after,html.tides-away .tide-loop{animation-play-state:paused!important;transition:none!important}
-@media(prefers-reduced-motion:reduce){.weather-layer,.dock-wake,.tide-switch{display:none!important}}
-@media(forced-colors:active){.weather-layer,.dock-wake{display:none}.tide-switch{border-color:ButtonText}}
-
-.current-film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;pointer-events:none;opacity:0;transition:opacity .46s ease-in;display:block}.current-film.lit{opacity:1}
-
-@media(max-width:620px){.current-film{inset:auto;left:-38.481013%;top:50%;transform:translateY(-50%);width:162.025316%;height:auto;aspect-ratio:16/9;max-width:none}}
-@media(prefers-reduced-motion:reduce),(forced-colors:active){.current-film{display:none!important}}
-
-footer.postcard-footer{display:block;padding:clamp(24px,4.5vw,70px) var(--edge) 0;background:#eae9df;border-top:1px solid #c4bdab;color:#234749}.card-sheet{max-width:1170px;margin:auto;position:relative;isolation:isolate;background:#fff9ed;border:1px solid #cbbca1;box-shadow:3px 5px 0 #d8d6c9}.card-head{position:relative;padding:clamp(24px,3.4vw,50px) clamp(18px,4vw,65px) 4px}.card-kicker{display:flex;align-items:center;gap:10px;font:500 .67rem/1.6 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:#695239}.card-kicker i{width:24px;border-top:1px solid #8e6a4d}.card-kicker span{color:#876548}.card-head h2{font:500 clamp(49px,6vw,95px)/.99 var(--serif);letter-spacing:-.048em;margin:.22em 0 .12em;color:#234749}.card-head h2 em{color:#376961}.card-head p{margin:.55em 0 .75em;color:#374d4b;font:500 clamp(16px,1.25vw,19px)/1.5 var(--serif);max-width:39em}.card-stamp{position:absolute;right:clamp(21px,4.3vw,70px);top:clamp(20px,3vw,50px);display:grid;place-content:center;place-items:center;width:87px;height:90px;gap:3px;color:#836144;border:1px dashed #a98763;outline:1px solid #bba586;outline-offset:-6px;transform:rotate(7deg);background:#f7edda}.card-stamp span,.card-stamp small{font:500 .44rem/1.4 var(--sans);letter-spacing:.12em}.card-stamp b{font:italic 500 2.05rem/1 var(--serif)}.card-actions{display:flex;gap:8px 13px;align-items:center;flex-wrap:wrap}.postcard-footer .observe,.postcard-footer .tide-switch{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 15px;border-radius:30px;font:500 .76rem/1.3 var(--sans);letter-spacing:.015em}.postcard-footer .observe{background:#305956;color:#fffbed;border:1px solid #305956}.postcard-footer .observe:hover{background:#244944}.postcard-footer .observe:disabled{opacity:.65;cursor:default}.postcard-footer .tide-switch{background:#fff9ed;color:#294d4c;border:1px solid #8c9889}.postcard-footer .tide-switch:hover{background:#eceddf}.postcard-footer :focus-visible{outline:3px solid #85543d;outline-offset:3px;box-shadow:none}
-.postcard-bay{position:relative;height:clamp(240px,28vw,380px);overflow:hidden;background:#faf6e9;isolation:isolate}.bay-wash{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 54%}.postcard-bay::after{content:'';position:absolute;inset:0;background:linear-gradient(#fff9ed,transparent 17%);pointer-events:none}.pup{position:absolute;z-index:1;pointer-events:none}.pup.pip{left:35%;bottom:20%;width:clamp(98px,12.4vw,173px);height:clamp(99px,12.4vw,174px)}.pup.pebble{left:54%;bottom:15%;width:clamp(115px,17vw,217px);height:clamp(66px,10vw,144px)}.bob,.bob img{width:100%;height:100%;display:block}.bob{position:relative;z-index:1;transform-origin:50% 90%}.bob img{object-fit:contain;object-position:center bottom;transform-origin:50% 85%}.pencil-ring{position:absolute;left:4%;bottom:-1%;width:94%;height:9%;border:1px solid #5c8d87;border-left-color:transparent;border-radius:50%;transform:rotate(-2deg);opacity:.55}.hello-marks{position:absolute;left:calc(35% - 6px);bottom:calc(20% + clamp(94px,11vw,155px));width:30px;height:28px;color:#b6754f;opacity:0;z-index:2}.card-sign{display:flex;gap:12px;align-items:center;justify-content:flex-end;padding:12px clamp(16px,4vw,60px) 14px;color:#42625c;font:italic 500 1.1rem/1.4 var(--serif)}.card-sign i{width:32px;border-top:1px solid #89a49a}.card-baseline{max-width:1170px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:8px 18px;padding:12px 0 16px;color:#355452;background:#eae9df}.card-baseline>span{font:500 .72rem/1.5 var(--sans);letter-spacing:.18em;text-transform:uppercase}.card-baseline nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}.card-baseline nav a{display:inline-flex;align-items:center;min-height:44px;font:500 .78rem/1.5 var(--sans);letter-spacing:0;text-transform:none;color:#2d4c49;background:#eae9df}.card-baseline nav a:hover{text-decoration:underline}
-@media(prefers-reduced-motion:no-preference){.postcard-bay.tide-active .pip .bob{animation:pipBobs 4s ease-in-out -.7s infinite}.postcard-bay.tide-active .pebble .bob{animation:driftBack 6s ease-in-out -1.4s infinite}.postcard-bay.tide-active .pencil-ring{animation:pencilTide 4s ease-in-out infinite}.postcard-bay.greeting .pip img{animation:helloPeek 1.6s ease-in-out both}.postcard-bay.greeting .pebble img{animation:helloRoll 1.8s .12s ease-in-out both}.postcard-bay.greeting .hello-marks{animation:inkHello 1.55s ease-out both}@keyframes pipBobs{0%,100%{transform:translate(0,1px) rotate(-2deg)}50%{transform:translate(2px,-5px) rotate(1deg)}}@keyframes driftBack{0%,100%{transform:translate(-3px,1px) rotate(-3deg)}50%{transform:translate(6px,-3px) rotate(3deg)}}@keyframes pencilTide{0%,100%{opacity:.38;transform:scaleX(.92)}50%{opacity:.58;transform:scaleX(1.08)}}@keyframes helloPeek{0%,100%{transform:none}28%{transform:translateY(-10px) rotate(-8deg)}49%{transform:translateY(-6px) rotate(3deg)}73%{transform:translateY(-8px) rotate(-5deg)}}@keyframes helloRoll{0%,100%{transform:none}35%{transform:rotate(9deg) translateY(-4px)}67%{transform:rotate(-5deg)}}@keyframes inkHello{0%,100%{opacity:0;transform:translateY(6px) scale(.7)}23%,70%{opacity:.83;transform:translateY(0) scale(1)}}}
-@media(max-width:680px){footer.postcard-footer{padding:24px 13px 0}.card-head{padding:21px 16px 9px}.card-head h2{font-size:clamp(42px,10vw,63px);max-width:85%}.card-head p{font-size:1rem;max-width:27em}.card-kicker{gap:6px;font-size:.58rem;letter-spacing:.1em}.card-kicker i{width:14px}.card-stamp{width:47px;height:49px;right:15px;top:13px;outline-offset:-4px;gap:0}.card-stamp span{display:none}.card-stamp b{font-size:1.35rem}.card-stamp small{font-size:.35rem}.postcard-bay{height:clamp(211px,54vw,310px)}.bay-wash{object-position:68% 53%}.pup.pip{left:19%;bottom:21%;width:clamp(77px,20vw,110px);height:clamp(78px,20vw,110px)}.pup.pebble{left:48%;bottom:17%;width:clamp(94px,27vw,141px);height:clamp(65px,19vw,95px)}.hello-marks{left:calc(19% - 6px);bottom:calc(21% + 20vw - 4px);width:24px}.card-sign{font-size:1rem;padding:7px 16px 9px}.card-baseline{flex-wrap:wrap;gap:0;padding:11px 0}.card-baseline nav{gap:2px 14px}.card-baseline nav a:first-child{display:inline-flex}}
-@media(prefers-reduced-motion:reduce){.postcard-footer .observe{display:none!important}}@media(forced-colors:active){.postcard-bay{forced-color-adjust:none}.postcard-footer .observe,.postcard-footer .tide-switch{border-color:ButtonText}}
-
-.card-stamp span{max-width:65px;text-align:center;text-wrap:balance}.pip .pencil-ring{left:18%;width:66%;bottom:9%}.pebble .pencil-ring{left:8%;width:86%;bottom:8%}.pip .bob img{mask-image:linear-gradient(to bottom,#000 83%,transparent 91%)}.hello-marks{left:calc(35% + 12px);bottom:calc(20% + clamp(85px,9.5vw,132px))}@media(max-width:680px){.hello-marks{left:calc(19% + 4px);bottom:calc(21% + clamp(63px,16vw,86px))}}
-
-
-.sound-glints{position:absolute;inset:0;overflow:hidden;pointer-events:none}.sound-glints i{position:absolute;left:var(--x);top:var(--y);width:var(--d);aspect-ratio:1;border-radius:50%;opacity:0;background:radial-gradient(circle at 43% 39%,#fff2c985 0%,#f3d59d77 24%,#edc78770 45%,#efdcb58c 59%,#e8cd994a 65%,transparent 73%)}.sound-glints i:nth-child(1){--x:8%;--y:31%;--d:clamp(22px,2.7vw,43px);--t:12s;--delay:-5s;--a:.77}.sound-glints i:nth-child(2){--x:13.5%;--y:33%;--d:14px;--t:15s;--delay:-9s;--a:.68}.sound-glints i:nth-child(3){--x:86%;--y:81%;--d:clamp(31px,4.8vw,76px);--t:19s;--delay:-11s;--a:.49}.sound-glints i:nth-child(4){--x:91%;--y:77%;--d:20px;--t:16s;--delay:-2s;--a:.75}
-@media(prefers-reduced-motion:no-preference){.hero.tide-active .sound-glints i{animation:glassDrift var(--t) ease-in-out var(--delay) infinite}@keyframes glassDrift{0%,100%{transform:translate(0,2px) scale(.88);opacity:calc(var(--a)*.48)}48%{transform:translate(10px,-11px) scale(1.07);opacity:var(--a)}75%{transform:translate(12px,-4px) scale(1);opacity:calc(var(--a)*.74)}}}
-@media(max-width:620px){.sound-glints i:nth-child(1){--x:78%;--y:78%;--d:23px}.sound-glints i:nth-child(2){--x:90%;--y:74%;--d:10px}.sound-glints i:nth-child(3){--x:4%;--y:83%;--d:33px}.sound-glints i:nth-child(4){display:none}}
-.chart-spread{grid-template-columns:minmax(0,1fr) minmax(345px,46%);align-items:center}.pilot-card{width:100%;max-width:540px;padding:15px 18px 14px;background:#f8f3e8;border:1px solid #cabea4;box-shadow:2px 3px 0 #ddd6c5}.pilot-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px}.pilot-head .chart-label{font-size:.615rem;letter-spacing:.17em}.pilot-head h3{font:italic 500 clamp(23px,2.1vw,31px)/1.12 var(--serif);letter-spacing:-.02em;color:#244945;margin:2px 0 0}.pilot-card .sail-control{min-height:44px;min-width:90px;flex:none}.pilot-card .crossing-chart{border:1px solid #bec6b5}.pilot-north{font:500 9px var(--sans);fill:#3f5c59}.passage-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.pilot-key{list-style:none;padding:0;margin:11px 0 0;display:flex;align-items:baseline;justify-content:space-between;gap:6px}.pilot-key li{display:flex;align-items:baseline;gap:5px;font:500 clamp(11px,1vw,13px)/1.4 var(--sans);color:#364e48}.pilot-key b{font:italic 500 15px/1 var(--serif);color:#795438}.pilot-card .boat-track{transform:translate(383px,80px)}.ink-passage{stroke-dashoffset:0}
-@media(prefers-reduced-motion:no-preference){.pilot-card.underway .boat-track{animation:pilotCross 7.2s cubic-bezier(.32,.03,.32,1) both}.pilot-card.underway .boat-rock{animation:boatRock 1.58s ease-in-out 4}.pilot-card.underway .ink-passage{animation:drawPassage 7.2s cubic-bezier(.32,.03,.32,1) both}.pilot-card.underway .buoy-rock{transform-origin:0 3px;animation:markRoll 7.2s ease-in-out both}.pilot-card.underway .harbor-light{animation:harborWelcome 7.2s linear both}@keyframes drawPassage{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes markRoll{0%,37%,66%,100%{transform:rotate(0)}47%{transform:rotate(9deg)}56%{transform:rotate(-6deg)}}@keyframes harborWelcome{0%,78%{opacity:0}87%{opacity:.56}100%{opacity:.19}}}
-@media(max-width:800px){.chart-spread{grid-template-columns:1fr}.pilot-card{max-width:530px}}@media(max-width:620px){.pilot-card{padding:11px 11px 10px}.pilot-key{gap:5px;flex-wrap:wrap}.pilot-key li{gap:4px;font-size:.67rem}.pilot-head{padding-bottom:9px}.pilot-key b{font-size:.85rem}}@media(prefers-reduced-motion:reduce),(forced-colors:active){.sound-glints{display:none}}@media(forced-colors:active){.pilot-card,.pilot-card .crossing-chart{border:1px solid CanvasText}.pilot-card .crossing-chart{forced-color-adjust:none}.pilot-card h3,.pilot-key li,.pilot-key b{color:CanvasText}}
-@keyframes pilotCross{0%{transform:translate(69.00px,108.00px)}4%{transform:translate(81.57px,102.26px)}8%{transform:translate(93.58px,96.06px)}12%{transform:translate(105.22px,89.72px)}16%{transform:translate(117.77px,82.96px)}20%{transform:translate(129.14px,77.35px)}24%{transform:translate(141.81px,72.16px)}28%{transform:translate(154.88px,68.41px)}32%{transform:translate(168.55px,66.53px)}36%{transform:translate(183.07px,66.94px)}40%{transform:translate(195.49px,69.22px)}44%{transform:translate(209.12px,73.88px)}48%{transform:translate(221.02px,79.95px)}52%{transform:translate(232.58px,87.46px)}56%{transform:translate(243.25px,95.12px)}60%{transform:translate(254.54px,102.67px)}64%{transform:translate(267.26px,108.78px)}68%{transform:translate(280.45px,111.50px)}72%{transform:translate(294.42px,110.62px)}76%{transform:translate(307.56px,107.38px)}80%{transform:translate(319.63px,102.53px)}84%{transform:translate(331.77px,96.03px)}88%{transform:translate(343.96px,89.12px)}92%{transform:translate(355.96px,83.74px)}96%{transform:translate(369.79px,80.45px)}100%{transform:translate(383.00px,80.00px)}}
-
-@media(max-width:620px) and (max-height:720px){.sound-glints i:nth-child(1){--y:68%}.sound-glints i:nth-child(2){--y:64%}.sound-glints i:nth-child(3){--y:69%}}
-
-
-.passage-art{width:100%;aspect-ratio:480/184;position:relative;border:1px solid #bec6b5;background:#e7eee5;overflow:hidden}.passage-print,.pilot-card .passage-art .crossing-chart{position:absolute;inset:0;width:100%;height:100%;display:block;border:0;pointer-events:none}.passage-print{object-fit:fill}.pilot-card .passage-art .crossing-chart{visibility:hidden}@media(prefers-reduced-motion:no-preference){.pilot-card.underway .passage-art .crossing-chart{visibility:visible}}</style><script defer src="intro.js" integrity="sha384-HNN9382yq90qHbcGlKy2qEiqXf9ILgP7HptuvG+HjQXH//7jOZ+crWY59OeVEj9E" crossorigin="anonymous"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header class="bar" id="top"><a class="wordmark" href="#top" aria-label="North Montauk, back to top"><img class="brand-seal" src="assets/north-montauk-seal.png" width="50" height="50" alt=""><img class="brand-word" src="assets/north-montauk-wordmark.png" width="175" height="16" alt="North Montauk"></a><nav aria-label="Page navigation"><a href="#island">The island</a><a href="#invitations">By invitation <span aria-hidden="true">↗</span></a></nav></header>
-<main id="main" tabindex="-1">
-<section class="hero" aria-labelledby="welcome"><picture><source type="image/jpeg" media="(max-width:620px), (min-width:621px) and (max-width:1000px) and (orientation:portrait)" sizes="(max-width:620px) max(100vw, 68svh), max(100vw, 98svh)" srcset="assets/island-at-golden-hour-mobile-528.jpg 528w, assets/island-at-golden-hour-mobile-800.jpg 800w, assets/island-at-golden-hour-mobile-1024.jpg 1024w, assets/island-at-golden-hour-mobile-1482.jpg 1482w"><source type="image/jpeg" sizes="max(100vw, min(167svh, 1920px))" srcset="assets/island-at-golden-hour-960.jpg 960w, assets/island-at-golden-hour-1440.jpg 1440w, assets/island-at-golden-hour-1920.jpg 1920w, assets/island-at-golden-hour-2560.jpg 2560w"><img class="hero-photo" decoding="async" src="assets/island-at-golden-hour-2560.jpg" width="2560" height="1440" alt="Artist’s rendering of North Montauk at golden hour: a boat at the dock, garden paths and the lighthouse above the water" fetchpriority="high"></picture><div class="hero-shade"></div><svg class="lantern-fx" aria-hidden="true" focusable="false"><defs><linearGradient id="lamp-gold"><stop stop-color="#fff2bd" stop-opacity=".0"/><stop offset="1" stop-color="#ffe1a2" stop-opacity=".7"/></linearGradient></defs><g class="lamp-anchor"><g class="lamp-fan"><path d="M0 0 -149 -8 -156 8Z" fill="url(#lamp-gold)"/></g><g class="lamp-star"><circle r="8.5" fill="#ffdf95" opacity=".25"/><path fill="#fff4ca" d="M0 -12 1.7 -2 10 0 1.7 1.8 0 12 -1.7 1.8 -10 0 -1.7 -2Z"/></g></g></svg>
-<div class="weather-layer" aria-hidden="true"><div class="sound-glints" aria-hidden="true"><i class="tide-loop"></i><i class="tide-loop"></i><i class="tide-loop"></i><i class="tide-loop"></i></div><svg class="sunwater" viewBox="0 0 160 78" aria-hidden="true" focusable="false"><g class="shine-a tide-loop"><path d="m9 53 12-2 12 1m15-12 10-1 9 1m31-20 7-.5 9-1M52 65l16-2 12 .5"/></g><g class="shine-b tide-loop"><path d="m25 32 11-2 13 1m27-12 8-1 8 .3M7 71l16-1 10 .2m77-36 11-1 13 .5"/></g></svg></div><div class="hero-copy"><p class="eyeline"><i></i>A private island <span> / </span> New York</p><h1 id="welcome">Meet me<br><em>on the island.</em></h1><p class="hero-detail">Arrive by water. By invitation.</p></div>
-<div class="hero-foot"><a class="down" href="#invitations"><span aria-hidden="true">↓</span> Who’s invited?</a><button type="button" class="tide-switch" hidden><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="pause-bars" d="M5.5 3v10m5-10v10"/><path class="play-wedge" d="m5 3 7 5-7 5z"/></svg><span>Pause motion</span></button><p class="figure-note"><b>I</b> &nbsp; / &nbsp; Golden hour · Artist’s rendering</p></div></section>
-<section class="journal" id="island" aria-labelledby="journal-title"><div class="journal-head chart-spread"><div class="journal-text"><p class="eyeline ink"><i></i> The crossing</p><h2 id="journal-title">The evening begins<br><em>on the water.</em></h2><p class="dek">From the deck, look for the lantern. That’s North Montauk.</p></div><div class="crossing-card pilot-card" role="group" aria-labelledby="passage-name" aria-describedby="passage-description"><div class="pilot-head"><div><p class="chart-label">Passage no. 01</p><h3 id="passage-name">The lighthouse run</h3></div><button class="sail-control" type="button" hidden><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 6.5a5.1 5.1 0 1 1-.1 3M3 2.8v3.9h3.9"/></svg><span>Set sail</span></button></div><p class="passage-sr" id="passage-description">Follow the little sailboat from the jetty, past the channel buoy and into the lighthouse landing. An illustrated passage, not a navigation chart.</p>
-<div class="passage-art"><img class="passage-print" src="assets/passage-chart.png" width="960" height="368" loading="lazy" alt=""><svg class="crossing-chart" viewBox="0 0 480 184" aria-hidden="true" focusable="false"><defs><pattern id="pilot-grid" width="33" height="33" patternUnits="userSpaceOnUse"><path d="M33 0H0v33" fill="none" stroke="#779991" stroke-opacity=".14" stroke-width=".7"/><path d="M0 0h2.2M0 0v2.2" stroke="#65837d" stroke-opacity=".36"/></pattern><pattern id="tidal-grass" width="13" height="11" patternUnits="userSpaceOnUse"><path d="m4 7 1-3m0 3 2-2" fill="none" stroke="#879681" stroke-opacity=".48" stroke-width=".75"/></pattern><path id="port-shore" d="M-2 82c11 3 13 14 27 18 11 2 17 8 21 16s18 7 24 16 12 11 22 14 13 14 25 19 32 4 39 21H-2Z"/><path id="light-islet" d="M363 64q5-7 15-8l11-9 11 1 14-7 16 3 13 7 14 3 8 7-8 6-12-1-11 5-8-1-11 5-10-2-12 3-11-5-9 1Z"/><path id="passage-line" d="M69 108C112 90 143 59 190 68S251 117 292 111 343 78 383 80"/><g id="pilot-wave" fill="none" stroke="#678a88" stroke-width=".9" stroke-linecap="round"><path d="M0 0q4-2.8 9 0t9 0m4-.5q3-1.8 6-.2"/></g><g id="chart-pine" fill="none" stroke="#71816e" stroke-width="1.2"><path d="M0 0v9m-3-3 3-5 3 5m-6 1 3-2 3 2"/></g></defs>
-<rect width="480" height="184" rx="2" fill="#e7eee5"/><rect width="480" height="184" fill="url(#pilot-grid)"/><g fill="none" stroke-linejoin="round"><use href="#port-shore" stroke="#a6c5bd" stroke-width="34" opacity=".36"/><use href="#port-shore" stroke="#d6e3d8" stroke-width="31"/><use href="#port-shore" stroke="#99b7af" stroke-width="15" opacity=".8"/><use href="#port-shore" stroke="#dfe6d6" stroke-width="12"/><use href="#light-islet" stroke="#a2beb6" stroke-width="27" opacity=".57"/><use href="#light-islet" stroke="#d9e5db" stroke-width="24"/><use href="#light-islet" stroke="#96b3a8" stroke-width="11"/><use href="#light-islet" stroke="#d5dfd0" stroke-width="8"/></g><g fill="#e1dac3" stroke="#938b70" stroke-width="1.2"><use href="#port-shore"/><use href="#light-islet"/></g><g fill="url(#tidal-grass)"><use href="#port-shore"/><use href="#light-islet"/></g><g fill="none" stroke="#a8997e" stroke-width="1" stroke-dasharray="2.5 3"><path d="M2 126c21 0 21-6 39-2m-34 44c30-15 44-26 68-19m334-87 12-7 18 1"/></g><g><use href="#chart-pine" x="16" y="118"/><use href="#chart-pine" x="34" y="145"/><use href="#chart-pine" x="58" y="157"/><use href="#chart-pine" x="63" y="155"/><use href="#chart-pine" x="435" y="52"/><use href="#chart-pine" x="440" y="54"/></g>
-<g fill="none" stroke-linecap="round"><path d="m45 121 17-15m-17 11 14-12" stroke="#625b48" stroke-width="2.4"/><path d="m46 118 14-12" stroke="#b79566" stroke-width="2.7"/><path d="m389 71-6 8m8-7-6 8" stroke="#897355" stroke-width="1.8"/></g><g opacity=".68"><use href="#pilot-wave" x="95" y="44"/><use href="#pilot-wave" x="142" y="119"/><use href="#pilot-wave" x="287" y="40"/><use href="#pilot-wave" x="356" y="141"/><use href="#pilot-wave" x="426" y="110"/></g>
-<g transform="translate(36 37)"><circle r="10" fill="none" stroke="#8a9c8c" stroke-width=".7"/><path d="M0-13 3 1 0-1-3 1Z" fill="#3e6561"/><path d="m0 12-2.6-11L0 3l2.6-2Z" fill="#a58c64"/><path d="M-13 0h26" stroke="#7d958a" stroke-width=".7"/><text y="-18" class="pilot-north" text-anchor="middle">N</text></g>
-<use href="#passage-line" fill="none" stroke="#816a4e" stroke-linecap="round" stroke-width="1.7" stroke-dasharray="1 5"/><path d="M69 108C112 90 143 59 190 68S251 117 292 111 343 78 383 80" class="ink-passage" pathLength="1" fill="none" stroke="#99623e" stroke-width="1.4" stroke-dasharray="1 1"/>
-<g class="channel-marker" transform="translate(230 72)"><g class="buoy-rock"><path d="m-6 2 2-4h7l2 4-3 3h-6Z" fill="#a25e46" stroke="#694f3e" stroke-width=".8"/><path d="M-2-2 0-14l3 12ZM0-15l2-3 2 3" fill="#b0704b" stroke="#785141" stroke-width=".95"/><path d="M-4-.5h7" stroke="#f1ddab" stroke-width="1.4"/></g><path d="M-9 6q8 3 17 0" fill="none" stroke="#75988e"/></g>
-<g transform="translate(409 60)" stroke="#625f4e" stroke-width="1.15" stroke-linejoin="round"><path d="m-8 1 4-26h8L8 1z" fill="#f6efd8"/><path d="m2-24 3 24H2Z" fill="#c8c5aa" stroke="none"/><path d="M-5.5-26h11v-2h-11z" fill="#6c7868"/><path d="M-4-28v-7h8v7Z" fill="#f3c577"/><path d="m-6-35 6-5 6 5z" fill="#92624a"/><path d="M0-40v-3m0 10v4m-1 8h2m-3 7h2m1 6h2" fill="none"/><circle class="harbor-light" cy="-31" r="8" fill="#f3bd65" opacity="0" stroke="none"/></g>
-<g class="boat-track"><g class="boat-rock"><g class="pilot-wake" fill="none" stroke="#769f99" stroke-width="1" stroke-linecap="round"><path d="M-13 2q-9 1-18 4m17-1-11 4m9-2-17 5"/></g><path d="M-13 0h28L9 5H-8Z" fill="#284e50"/><path d="M-12 1h22" stroke="#c79763" stroke-width="1.5"/><path d="M0-22v22" stroke="#675946" stroke-width="1.3"/><path d="M-2-20v17h-12z" fill="#fff9e8" stroke="#80745b" stroke-width=".85"/><path d="M2-16 11-3H2Z" fill="#d1a571" stroke="#8c7353" stroke-width=".65"/><path d="M0-23h6l-3 2-3-.6z" fill="#ad6047"/></g></g>
-</svg></div><ol class="pilot-key" aria-label="Passage waypoints"><li><b>01</b>The jetty</li><li><b>02</b>Channel buoy</li><li><b>03</b>North Montauk</li></ol></div></div>
-<div class="plates"><figure class="plate study"><div class="tide-frame"><picture><source type="image/jpeg" media="(max-width:620px)" sizes="calc(93vw - 40px)" srcset="assets/arriving-by-water-mobile-440.jpg 440w, assets/arriving-by-water-mobile-760.jpg 760w, assets/arriving-by-water-mobile-1080.jpg 1080w"><source type="image/jpeg" sizes="(min-width:1380px) 690px, 58vw" srcset="assets/arriving-by-water-640.jpg 640w, assets/arriving-by-water-960.jpg 960w, assets/arriving-by-water-1400.jpg 1400w"><img src="assets/arriving-by-water-1400.jpg" width="1400" height="916" loading="lazy" fetchpriority="low" decoding="async" alt="Artist’s study of a boat alongside the wooden landing, with evening light on the water"></picture><svg aria-hidden="true" focusable="false" class="dock-wake" viewBox="0 0 160 88"><g class="wake-a tide-loop"><path d="M56 16Q39 38 4 46m64-25Q58 50 29 66"/></g><g class="wake-b tide-loop"><path d="M55 15Q38 36 6 45m62-24Q59 48 32 63"/></g></svg></div><figcaption><span>Plate II · Artist’s study</span><b>The landing</b></figcaption></figure>
-<figure class="plate seals"><div class="tide-frame"><picture><source type="image/jpeg" media="(max-width:620px)" sizes="calc(85vw - 35px)" srcset="assets/shore-mobile-400.jpg 400w, assets/shore-mobile-640.jpg 640w, assets/shore-mobile-790.jpg 790w"><source type="image/jpeg" sizes="(min-width:1380px) 405px, 35vw" srcset="assets/shore-480.jpg 480w, assets/shore-800.jpg 800w, assets/shore-1280.jpg 1280w"><img src="assets/shore-1280.jpg" width="1280" height="720" loading="lazy" fetchpriority="low" decoding="async" alt="Seals in clear water alongside the island’s rocky shore"></picture><video class="current-film" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" data-film="assets/shallows-current.webm"></video></div><figcaption><span>Plate III</span><b>The residents</b></figcaption><p>Off the rocks, seals drift in the shallows.</p></figure></div></section>
-<section class="invite" id="invitations" aria-labelledby="invite-title"><div class="invite-inner"><div class="sealmark"><img src="assets/north-montauk-signature-reverse.png" width="600" height="450" loading="lazy" fetchpriority="low" decoding="async" alt="North Montauk lighthouse seal. North of everything else."></div><div><p class="eyeline ink"><i></i> Private correspondence</p><h2 id="invite-title">By <em>invitation.</em></h2><p>If someone sent you here, start with their name.</p><button type="button" id="open-intro" hidden aria-haspopup="dialog" aria-controls="introduction" class="introduce">Request an introduction <svg class="letter-glyph" viewBox="0 0 28 23" aria-hidden="true" focusable="false"><path class="letter-paper" d="M5 7h18v12H5z"/><path class="letter-case" d="M2 6h24v14H2z"/><path class="letter-seam" d="m3 19 8-7m14 7-8-7"/><path class="letter-flap" d="m2 6 12 9 12-9Z"/></svg></button><noscript><p>The introduction demo requires JavaScript. No request is sent from this preview.</p></noscript></div></div></section>
-</main><footer class="postcard-footer" id="postcard"><div class="card-sheet"><div class="card-head"><div class="card-kicker"><i></i> Postcard no. 01 <span>/</span> North Montauk</div><div class="card-stamp" aria-hidden="true"><span>LONG ISLAND SOUND</span><b>NM</b><small>BY WATER</small></div><h2>Wish you were <em>here.</em></h2><p>The water’s lovely. The locals say hello.</p><div class="card-actions"><button type="button" class="observe" hidden>Wave hello <span aria-hidden="true">↗</span></button><button type="button" class="tide-switch" hidden><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="pause-bars" d="M5.5 3v10m5-10v10"/><path class="play-wedge" d="m5 3 7 5-7 5z"/></svg><span>Pause motion</span></button></div></div><div class="night-water postcard-bay" role="img" aria-label="A sunny pencil-and-watercolor postcard: one seal pup peeks up, while its friend floats on its back near the lighthouse."><img class="bay-wash" alt="" width="1800" height="771" loading="lazy" decoding="async" src="assets/postcard-bay.jpg" srcset="assets/postcard-bay-600.jpg 600w, assets/postcard-bay-1000.jpg 1000w, assets/postcard-bay-1500.jpg 1500w, assets/postcard-bay.jpg 2000w" sizes="(max-width:680px) clamp(492px, 126vw, 723px), min(90vw, 1168px)"><div class="pup pip"><div class="bob"><img alt="" loading="lazy" decoding="async" width="440" height="440" src="assets/postcard-pip.png" srcset="assets/postcard-pip-260.png 260w, assets/postcard-pip-390.png 390w, assets/postcard-pip.png 520w" sizes="(max-width:680px) clamp(80px, 21vw, 115px), clamp(102px, 13vw, 180px)"></div><i class="pencil-ring"></i></div><div class="pup pebble"><div class="bob"><img alt="" loading="lazy" decoding="async" width="540" height="360" src="assets/postcard-pebble.png" srcset="assets/postcard-pebble-300.png 300w, assets/postcard-pebble-450.png 450w, assets/postcard-pebble.png 600w" sizes="(max-width:680px) clamp(98px, 28vw, 147px), clamp(120px, 18vw, 226px)"></div><i class="pencil-ring"></i></div><svg class="hello-marks" aria-hidden="true" viewBox="0 0 40 35"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m4 13 4 6m6-14 2 8m11-9-3 8"/></g></svg></div><div class="card-sign"><i></i> With love, North Montauk</div></div><div class="card-baseline"><span>North Montauk</span><nav aria-label="Footer navigation"><a href="#island">The island</a><a href="#invitations">By invitation</a><a href="#top">Back to the water ↑</a></nav></div></footer>
-<dialog id="introduction" aria-labelledby="dialog-title" aria-describedby="preview-note"><div class="dialog-inner"><button type="button" id="close-intro" aria-label="Close introduction" class="close">×</button><div id="entry"><p class="eyeline ink"><svg class="letter-glyph" viewBox="0 0 28 23" aria-hidden="true" focusable="false"><path class="letter-paper" d="M5 7h18v12H5z"/><path class="letter-case" d="M2 6h24v14H2z"/><path class="letter-seam" d="m3 19 8-7m14 7-8-7"/><path class="letter-flap" d="m2 6 12 9 12-9Z"/></svg> Private correspondence</p><h2 id="dialog-title">An <em>introduction.</em></h2><p id="preview-note">Preview only. All fields are required. Nothing you enter is sent or saved.</p><form id="intro-form" method="dialog" novalidate><label for="guest-name">Your name</label><input id="guest-name" type="text" required maxlength="100" autocomplete="name" aria-describedby="guest-name-error"><span class="field-error" id="guest-name-error" hidden></span><label for="guest-email">Email address</label><input id="guest-email" type="email" required maxlength="200" autocomplete="email" aria-describedby="guest-email-error"><span class="field-error" id="guest-email-error" hidden></span><label for="referral">Who introduced you?</label><input id="referral" type="text" required maxlength="100" autocomplete="off" aria-describedby="referral-error"><span class="field-error" id="referral-error" hidden></span><button type="submit" class="introduce">Preview request <span aria-hidden="true">↗</span></button></form></div><div id="finished" hidden><p class="eyeline ink"><i></i> Private correspondence</p><h2 id="finish-title" tabindex="-1">Preview <em>complete.</em></h2><p>Your details have been cleared. No request was sent.</p><button type="button" id="done" class="introduce">Return to the island <span aria-hidden="true">↗</span></button></div></div></dialog>
-</body></html>
+    <section id="invitation" tabindex="-1" class="invitation" aria-labelledby="invitation-title">
+      <div class="frame correspondence">
+        <img class="signature" data-backup="backup/signature.png" src="images/signature.png" width="600" height="450" alt="North Montauk. North of everything else." loading="lazy">
+        <div>
+          <p class="label">Private correspondence</p>
+          <h2 id="invitation-title">By <em>invitation.</em></h2>
+          <p>For an introduction, a private gathering or help planning an accessible visit, please contact the private office. If someone sent you here, start with their name.</p>
+          <div class="contact">
+            <a class="phone" href="tel:+18457876836"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.4-2l-3.4-1a2 2 0 0 0-2 .5l-1.4 1.3A16 16 0 0 1 8 11l1.5-1.5a2 2 0 0 0 .4-2L8 4a2 2 0 0 0-2-1Z"/></svg>(845) 787-6836</a>
+            <a class="social" href="https://www.instagram.com/northmontauk/" aria-label="@northmontauk on Instagram">@northmontauk</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="frame"><span>© North Montauk</span><a href="#invitation">Accessibility &amp; contact</a><a href="#top">Back to top</a></div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="view-name">
+    <div class="viewer-top"><span>North Montauk</span><button type="button" class="close" aria-label="Close gallery" autofocus>Close <span aria-hidden="true">×</span></button></div>
+    <div class="photo-stage"><img id="large-img" alt=""></div>
+    <div class="viewer-bottom">
+      <div class="viewer-text" aria-live="polite" aria-atomic="true">
+        <h2 id="view-name">Island gallery</h2>
+        <p id="view-details"></p>
+      </div>
+      <div class="change">
+        <button type="button" class="prev" aria-label="Previous image"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+        <button type="button" class="next" aria-label="Next image"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
